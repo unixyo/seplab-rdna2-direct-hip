@@ -1,0 +1,219 @@
+{
+  "best_d64_long_mode": 0,
+  "models": {
+    "deeffect": {
+      "orig_batch_size": 1,
+      "golden_30s_sec": [
+        14.159
+      ],
+      "baseline_triton_30s_sec": [
+        7.412895471999946,
+        7.410730407005758
+      ],
+      "baseline_snr_db": 68.446,
+      "baseline_vram_mib": 1633.0,
+      "profile_before": {
+        "ms": {
+          "chunk_total_ms": 1481.47,
+          "time_attention": 882.031,
+          "freq_attention": 361.613,
+          "time_ffn": 101.651,
+          "freq_ffn": 99.75,
+          "stft_istft_rearrange_other": 21.881,
+          "mask_estimator": 9.432,
+          "band_split": 3.807,
+          "final_norm": 1.304
+        },
+        "pct": {
+          "time_attention": 59.54,
+          "freq_attention": 24.41,
+          "time_ffn": 6.86,
+          "freq_ffn": 6.73,
+          "stft_istft_rearrange_other": 1.48,
+          "mask_estimator": 0.64,
+          "band_split": 0.26,
+          "final_norm": 0.09
+        }
+      },
+      "profile_after_hip": {
+        "ms": {
+          "chunk_total_ms": 708.704,
+          "time_attention": 390.667,
+          "freq_attention": 117.809,
+          "time_ffn": 84.999,
+          "freq_ffn": 83.667,
+          "stft_istft_rearrange_other": 21.642,
+          "mask_estimator": 7.454,
+          "band_split": 2.361,
+          "final_norm": 0.106
+        },
+        "pct": {
+          "time_attention": 55.12,
+          "freq_attention": 16.62,
+          "time_ffn": 11.99,
+          "freq_ffn": 11.81,
+          "stft_istft_rearrange_other": 3.05,
+          "mask_estimator": 1.05,
+          "band_split": 0.33,
+          "final_norm": 0.01
+        }
+      },
+      "hip_matched_bs_30s_sec": [
+        3.5383619209969766,
+        3.5677084139970248
+      ],
+      "hip_matched_bs_snr_db": 68.158,
+      "hip_matched_bs_vram_mib": 1436.8,
+      "hip_flagship_bs4_30s_sec": [
+        3.612623638000514,
+        3.6206336809991626
+      ],
+      "hip_flagship_bs4_snr_db": 68.16,
+      "hip_bs4_vs_matched_snr_db": 68.538,
+      "hip_flagship_bs4_vram_mib": 4548.9
+    },
+    "karaoke_fb": {
+      "orig_batch_size": 2,
+      "golden_30s_sec": [
+        17.972390797003754
+      ],
+      "baseline_triton_30s_sec": [
+        8.979690293999738,
+        8.994809757998155
+      ],
+      "baseline_snr_db": 68.623,
+      "baseline_vram_mib": 3134.4,
+      "profile_before": {
+        "ms": {
+          "chunk_total_ms": 1494.654,
+          "time_attention": 889.763,
+          "freq_attention": 362.955,
+          "time_ffn": 102.291,
+          "freq_ffn": 100.288,
+          "stft_istft_rearrange_other": 22.603,
+          "mask_estimator": 9.562,
+          "band_split": 5.877,
+          "final_norm": 1.315
+        },
+        "pct": {
+          "time_attention": 59.53,
+          "freq_attention": 24.28,
+          "time_ffn": 6.84,
+          "freq_ffn": 6.71,
+          "stft_istft_rearrange_other": 1.51,
+          "mask_estimator": 0.64,
+          "band_split": 0.39,
+          "final_norm": 0.09
+        }
+      },
+      "profile_after_hip": {
+        "ms": {
+          "chunk_total_ms": 711.66,
+          "time_attention": 392.913,
+          "freq_attention": 118.048,
+          "time_ffn": 85.145,
+          "freq_ffn": 83.468,
+          "stft_istft_rearrange_other": 22.177,
+          "mask_estimator": 7.532,
+          "band_split": 2.263,
+          "final_norm": 0.112
+        },
+        "pct": {
+          "time_attention": 55.21,
+          "freq_attention": 16.59,
+          "time_ffn": 11.96,
+          "freq_ffn": 11.73,
+          "stft_istft_rearrange_other": 3.12,
+          "mask_estimator": 1.06,
+          "band_split": 0.32,
+          "final_norm": 0.02
+        }
+      },
+      "hip_matched_bs_30s_sec": [
+        4.343646073000855,
+        4.35725654700218
+      ],
+      "hip_matched_bs_snr_db": 68.622,
+      "hip_matched_bs_vram_mib": 2728.7,
+      "hip_flagship_bs4_30s_sec": [
+        4.363942039999529,
+        4.346327963998192
+      ],
+      "hip_flagship_bs4_snr_db": 68.622,
+      "hip_bs4_vs_matched_snr_db": 87.374,
+      "hip_flagship_bs4_vram_mib": 4793.4
+    },
+    "solovoice_pope": {
+      "orig_batch_size": 1,
+      "golden_30s_sec": [
+        12.08629714899871,
+        12.081340113996703
+      ],
+      "profile_before_fp32_ref": {
+        "ms": {
+          "chunk_total_ms": 1725.764,
+          "time_attention": 1074.918,
+          "freq_attention": 505.125,
+          "time_ffn": 61.566,
+          "freq_ffn": 61.565,
+          "stft_istft_rearrange_other": 11.113,
+          "mask_estimator": 7.494,
+          "band_split": 3.466,
+          "final_norm": 0.518
+        },
+        "pct": {
+          "time_attention": 62.29,
+          "freq_attention": 29.27,
+          "time_ffn": 3.57,
+          "freq_ffn": 3.57,
+          "stft_istft_rearrange_other": 0.64,
+          "mask_estimator": 0.43,
+          "band_split": 0.2,
+          "final_norm": 0.03
+        }
+      },
+      "upstream_triton_pope_30s_sec": [
+        8.133373810997,
+        8.144925821005017
+      ],
+      "upstream_triton_pope_snr_db": 69.584,
+      "upstream_triton_pope_vram_mib": 1525.0,
+      "profile_after_hip": {
+        "ms": {
+          "chunk_total_ms": 494.833,
+          "time_attention": 277.132,
+          "freq_attention": 86.709,
+          "freq_ffn": 56.936,
+          "time_ffn": 56.669,
+          "stft_istft_rearrange_other": 11.104,
+          "mask_estimator": 3.825,
+          "band_split": 2.398,
+          "final_norm": 0.058
+        },
+        "pct": {
+          "time_attention": 56.01,
+          "freq_attention": 17.52,
+          "freq_ffn": 11.51,
+          "time_ffn": 11.45,
+          "stft_istft_rearrange_other": 2.24,
+          "mask_estimator": 0.77,
+          "band_split": 0.48,
+          "final_norm": 0.01
+        }
+      },
+      "hip_matched_bs_30s_sec": [
+        3.4918331790031516,
+        3.497719507999136
+      ],
+      "hip_matched_bs_snr_db": 69.66,
+      "hip_matched_bs_vram_mib": 1797.7,
+      "hip_flagship_bs4_30s_sec": [
+        3.55754605599941,
+        3.5843971360009164
+      ],
+      "hip_flagship_bs4_snr_db": 69.752,
+      "hip_bs4_vs_matched_snr_db": 70.607,
+      "hip_flagship_bs4_vram_mib": 4291.3
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "order": [
+    "v1_A1",
+    "v2_B1",
+    "v2_B2",
+    "v1_A2"
+  ],
+  "process_isolated": true,
+  "seconds_override": 30.0,
+  "models": {
+    "deeffect": {
+      "v1_sec": [
+        3.5575916099987808,
+        3.5484771599949454
+      ],
+      "v2_sec": [
+        3.3285645469950396,
+        3.3471183859946905
+      ],
+      "v1_mean_sec": 3.553034384996863,
+      "v2_mean_sec": 3.337841466494865,
+      "speedup_v2_over_v1": 1.0644706828236443,
+      "runtime_reduction_pct": 6.056595438836099,
+      "v1_peak_vram_mib": 1389.5400390625,
+      "v2_peak_vram_mib": 1451.15380859375,
+      "snr_db_vs_v1": 66.84516058791084,
+      "full_song_snr_db_vs_reference": 66.94747905811374,
+      "v1_snr_db_vs_reference": 69.45256160421684,
+      "logMel_cos": 0.9999999826891557,
+      "raw_nonfinite": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "repeat_max_abs_diff": 0.0,
+      "repeat_sha256_identical": true,
+      "quality_pass": true,
+      "speed_goal_pass": true,
+      "legs": [
+        {
+          "root": "/tmp/seplab_v1_floor",
+          "pid": 949041,
+          "backend": "hip",
+          "sec": 3.5575916099987808,
+          "peak_vram_mib": 1389.5400390625,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 5,
+          "duration_sec": 30.0,
+          "sample_rate": 44100,
+          "waveform_sha256": "7b7c7edfe1a90f7b037452d4895fa914a9304777c4dbce6bde2e8a97ff2c4c4d",
+          "batch_size": 1,
+          "patch_info": {
+            "tier_info": {
+              "name": "AMD Radeon RX 6900 XT",
+              "gcn_arch": "gfx1030",
+              "supported_rdna2": true,
+              "raw_mp_count": 40,
+              "physical_cus": 80,
+              "vram_mib": 16368,
+              "tier": "flagship_80cu",
+              "effective_tier": "flagship_80cu"
+            },
+            "patched_rmsnorm": 58,
+            "patched_rmsnorm_d256": 58,
+            "patched_attention": 24,
+            "patched_bandsplit": 1,
+            "patched_mask_estimator": 1
+          },
+          "dispatch_counts": {
+            "hip_bandsplit_batched": 5,
+            "hip_rmsnorm_d256": 245,
+            "hip_d64_flash_multi": 60,
+            "hip_d64_flash_single64": 60,
+            "hip_mask_estimator_batched": 5
+          },
+          "source_sha256": "bc818054dcba3cb3fa33dc2581da65ad2951dd66cdd90fdef06fafbe8915b88c",
+          "library_sha256": "5e9413a08af4efe4efacbd7660671318914f666d92cb7834b823134188c3ad02"
+        },
+        {
+          "root": "<worktree>/seplab-rdna2-direct-hip",
+          "pid": 949227,
+          "backend": "hip",
+          "sec": 3.3285645469950396,
+          "peak_vram_mib": 1451.15380859375,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 5,
+          "duration_sec": 30.0,
+          "sample_rate": 44100,
+          "waveform_sha256": "3a134bb805aa0ed4596abc03476a78db2c1a2c9768427142bfead87959200f54",
+          "batch_size": 1,
+          "patch_info": {
+            "tier_info": {
+              "name": "AMD Radeon RX 6900 XT",
+              "gcn_arch": "gfx1030",
+              "supported_rdna2": true,
+              "raw_mp_count": 40,
+              "physical_cus": 80,
+              "vram_mib": 16368,
+              "tier": "flagship_80cu",
+              "effective_tier": "flagship_80cu"
+            },
+            "patched_rmsnorm": 58,
+            "patched_rmsnorm_d256": 58,
+            "patched_attention": 24,
+            "patched_bandsplit": 1,
+            "patched_mask_estimator": 1,
+            "patched_ffn": 24,
+            "patched_transformer": 24,
+            "patched_mel_csr": 0,
+            "tunableop_enabled": false
+          },
+          "dispatch_counts": {
+            "hip_bandsplit_batched": 5,
+            "hip_rmsnorm_d256": 245,
+            "hip_qkvg_single_gemm": 120,
+            "hip_d64_flash_multi": 60,
+            "hip_ffn_bias_gelu": 120,
+            "hip_ffn_addmm_residual": 120,
+            "hip_d64_flash_single64": 60,
+            "hip_mask_estimator_batched": 5
+          },
+          "source_sha256": "aa985d7ef91906ec86ba99373b5a92cd1bc9af2856b0cc64a92e88462cd70b11",
+          "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39"
+        },
+        {
+          "root": "<worktree>/seplab-rdna2-direct-hip",
+          "pid": 949381,
+          "backend": "hip",
+          "sec": 3.3471183859946905,
+          "peak_vram_mib": 1451.15380859375,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 5,
+          "duration_sec": 30.0,
+          "sample_rate": 44100,
+          "waveform_sha256": "3a134bb805aa0ed4596abc03476a78db2c1a2c9768427142bfead87959200f54",
+          "batch_size": 1,
+          "patch_info": {
+            "tier_info": {
+              "name": "AMD Radeon RX 6900 XT",
+              "gcn_arch": "gfx1030",
+              "supported_rdna2": true,
+              "raw_mp_count": 40,
+              "physical_cus": 80,
+              "vram_mib": 16368,
+              "tier": "flagship_80cu",
+              "effective_tier": "flagship_80cu"
+            },
+            "patched_rmsnorm": 58,
+            "patched_rmsnorm_d256": 58,
+            "patched_attention": 24,
+            "patched_bandsplit": 1,
+            "patched_mask_estimator": 1,
+            "patched_ffn": 24,
+            "patched_transformer": 24,
+            "patched_mel_csr": 0,
+            "tunableop_enabled": false
+          },
+          "dispatch_counts": {
+            "hip_bandsplit_batched": 5,
+            "hip_rmsnorm_d256": 245,
+            "hip_qkvg_single_gemm": 120,
+            "hip_d64_flash_multi": 60,
+            "hip_ffn_bias_gelu": 120,
+            "hip_ffn_addmm_residual": 120,
+            "hip_d64_flash_single64": 60,
+            "hip_mask_estimator_batched": 5
+          },
+          "source_sha256": "aa985d7ef91906ec86ba99373b5a92cd1bc9af2856b0cc64a92e88462cd70b11",
+          "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39"
+        },
+        {
+          "root": "/tmp/seplab_v1_floor",
+          "pid": 949604,
+          "backend": "hip",
+          "sec": 3.5484771599949454,
+          "peak_vram_mib": 1389.5400390625,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 5,
+          "duration_sec": 30.0,
+          "sample_rate": 44100,
+          "waveform_sha256": "7b7c7edfe1a90f7b037452d4895fa914a9304777c4dbce6bde2e8a97ff2c4c4d",
+          "batch_size": 1,
+          "patch_info": {
+            "tier_info": {
+              "name": "AMD Radeon RX 6900 XT",
+              "gcn_arch": "gfx1030",
+              "supported_rdna2": true,
+              "raw_mp_count": 40,
+              "physical_cus": 80,
+              "vram_mib": 16368,
+              "tier": "flagship_80cu",
+              "effective_tier": "flagship_80cu"
+            },
+            "patched_rmsnorm": 58,
+            "patched_rmsnorm_d256": 58,
+            "patched_attention": 24,
+            "patched_bandsplit": 1,
+            "patched_mask_estimator": 1
+          },
+          "dispatch_counts": {
+            "hip_bandsplit_batched": 5,
+            "hip_rmsnorm_d256": 245,
+            "hip_d64_flash_multi": 60,
+            "hip_d64_flash_single64": 60,
+            "hip_mask_estimator_batched": 5
+          },
+          "source_sha256": "bc818054dcba3cb3fa33dc2581da65ad2951dd66cdd90fdef06fafbe8915b88c",
+          "library_sha256": "5e9413a08af4efe4efacbd7660671318914f666d92cb7834b823134188c3ad02"
+        }
+      ],
+      "reference": {
+        "root": "/tmp/seplab_v1_floor",
+        "pid": 949786,
+        "backend": "reference",
+        "sec": 14.953499848001229,
+        "peak_vram_mib": 2513.0,
+        "raw_nonfinite": 0,
+        "raw_forward_calls": 5,
+        "duration_sec": 30.0,
+        "sample_rate": 44100,
+        "waveform_sha256": "5389f202e414fae63991e82dde6b60e9fcdafcd41526af1eec4aa705e02991e1",
+        "batch_size": 1,
+        "patch_info": null,
+        "dispatch_counts": {},
+        "source_sha256": "bc818054dcba3cb3fa33dc2581da65ad2951dd66cdd90fdef06fafbe8915b88c",
+        "library_sha256": "5e9413a08af4efe4efacbd7660671318914f666d92cb7834b823134188c3ad02"
+      }
+    }
+  }
+}

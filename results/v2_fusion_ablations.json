@@ -1,0 +1,1030 @@
+{
+  "wide_only": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 963263,
+    "backend": "hip",
+    "sec": 3.3055222960028914,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "0",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "0",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "original",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_TUNABLE": "0"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1441.451171875,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "7b7c7edfe1a90f7b037452d4895fa914a9304777c4dbce6bde2e8a97ff2c4c4d",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 0,
+      "tunableop_enabled": false
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_rmsnorm_d256": 245,
+      "hip_d64_flash_multi": 60,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "fad2cd9d1621248f926cdd889a8f220c257d4ef23b3bd91a28becfccedfaa14f",
+      "src/seplab_v2_transformer.py": "09fb2371d9df24317ddfc2dc61c56c7fd1ec753db98d23d6b7da4c746e279caf"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 69.45256160421684,
+    "logMel_cos": 0.9999999878403752,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "0",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_FFN_MODE": "original",
+      "SEPLAB_ATTN_ADDMM": "0",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_AXIAL_PACK": "0",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "wide_axial": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 963796,
+    "backend": "hip",
+    "sec": 3.3194311699990067,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "0",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "original",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_TUNABLE": "0"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1441.451171875,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "510fd0586d7abbf819f42c40fd2348c8d96dd258ad16f23394e3334b01815f2f",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": false
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "fad2cd9d1621248f926cdd889a8f220c257d4ef23b3bd91a28becfccedfaa14f",
+      "src/seplab_v2_transformer.py": "09fb2371d9df24317ddfc2dc61c56c7fd1ec753db98d23d6b7da4c746e279caf"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 69.52802662774926,
+    "logMel_cos": 0.9999999878336993,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "0",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_FFN_MODE": "original",
+      "SEPLAB_ATTN_ADDMM": "0",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "all_fused_tuned": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 967496,
+    "backend": "hip",
+    "sec": 3.1262819149997085,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1503.31494140625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "bb4c27c228bd5f31337d9ce139c0d5e87d68a955cfc5f6c273bb70db6c12cdc5",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_qkvg_single_gemm": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_ffn_bias_gelu": 120,
+      "hip_ffn_addmm_residual": 120,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 67.13186599530621,
+    "logMel_cos": 0.999999981506524,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "separate_qkv": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 967859,
+    "backend": "hip",
+    "sec": 2.9977952990011545,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1471.67041015625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "440abbef21cdb25f55dc51a9fe2961b2c9ef69d329839c7a94bfa7735b9a7c5d",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_ffn_bias_gelu": 120,
+      "hip_ffn_addmm_residual": 120,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 67.0211871852735,
+    "logMel_cos": 0.999999981635245,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "native_bias_gelu": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 968164,
+    "backend": "hip",
+    "sec": 3.2067094150042976,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "linear",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "linear",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1503.31494140625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "a7b1aa6a4ff2a97a76669313e3072d55e9e54024df30d3e0e79af53155158369",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_qkvg_single_gemm": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_ffn_addmm_residual": 120,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 67.18631614648329,
+    "logMel_cos": 0.9999999832959839,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_FFN_MODE": "linear",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "native_ffn_residual": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 968424,
+    "backend": "hip",
+    "sec": 3.11819994700636,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1503.31494140625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "a586dcb85375c81ac2b362a49c20eb5050c1c741d6219a9d9610d0aafd5ff834",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_qkvg_single_gemm": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_ffn_bias_gelu": 120,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 69.59300915358025,
+    "logMel_cos": 0.9999999876718021,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "separate_qkv_native_residual": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 968778,
+    "backend": "hip",
+    "sec": 3.024659305003297,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1471.67041015625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "1bf9dc0b5a1e57e2c5f22a445fcd3476e0e5025b5cc67479c8aedd5887586598",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_ffn_bias_gelu": 120,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 68.99392702660339,
+    "logMel_cos": 0.9999999874561468,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "0",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "native_bias_native_residual": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 969047,
+    "backend": "hip",
+    "sec": 3.2101698690021294,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "linear",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_FFN_MODE": "linear",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1503.31494140625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "d7958fdd030c466a8f15df5945081aa0e16d8ac5c1516a7c2fe5fe05e99452cb",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_qkvg_single_gemm": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 69.2890549259082,
+    "logMel_cos": 0.9999999878384187,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_FFN_MODE": "linear",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "0",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1"
+    },
+    "quality_pass": true
+  },
+  "aligned8_projection": {
+    "root": "<worktree>/seplab-rdna2-direct-hip",
+    "pid": 969225,
+    "backend": "hip",
+    "sec": 3.102979661001882,
+    "execution_flags": {
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_QKVG_ALIGN": "8",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "effective_flags": {
+      "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+      "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_QKVG_ALIGN": "8",
+      "SEPLAB_TUNABLE": "1"
+    },
+    "imported_sources": {
+      "utils.settings": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+        "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+      },
+      "utils.model_utils": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+        "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+      },
+      "models.bs_roformer.bs_roformer": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+        "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+      },
+      "PoPE_pytorch.pope": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+        "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+      },
+      "models.bs_roformer.attend": {
+        "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+        "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+      }
+    },
+    "config_sha256": "1fef5aada1fc9a5aade296b81c4b64b0463dd335de1b21982b6b275b3821a6ba",
+    "checkpoint_sha256": "c18a1bcb951257166cef8ab2455cd15b53961836f29b5ddae632846ec6800b5e",
+    "peak_vram_mib": 1491.24853515625,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 5,
+    "duration_sec": 30.0,
+    "sample_rate": 44100,
+    "waveform_sha256": "bb4c27c228bd5f31337d9ce139c0d5e87d68a955cfc5f6c273bb70db6c12cdc5",
+    "batch_size": 1,
+    "patch_info": {
+      "tier_info": {
+        "name": "AMD Radeon RX 6900 XT",
+        "gcn_arch": "gfx1030",
+        "supported_rdna2": true,
+        "raw_mp_count": 40,
+        "physical_cus": 80,
+        "vram_mib": 16368,
+        "tier": "flagship_80cu",
+        "effective_tier": "flagship_80cu"
+      },
+      "patched_rmsnorm": 58,
+      "patched_rmsnorm_d256": 58,
+      "patched_attention": 24,
+      "patched_bandsplit": 1,
+      "patched_mask_estimator": 1,
+      "patched_ffn": 24,
+      "patched_transformer": 24,
+      "patched_mel_csr": 0,
+      "patched_axial_pack": 1,
+      "tunableop_enabled": true
+    },
+    "dispatch_counts": {
+      "hip_bandsplit_batched": 5,
+      "hip_axial_single_pack_view": 120,
+      "hip_axial_norm_fused": 120,
+      "hip_qkvg_single_gemm": 120,
+      "hip_d64_flash_multi": 60,
+      "hip_rmsnorm_d256": 125,
+      "hip_ffn_bias_gelu": 120,
+      "hip_ffn_addmm_residual": 120,
+      "hip_d64_flash_single64": 60,
+      "hip_mask_estimator_batched": 5
+    },
+    "source_sha256": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+    "source_bundle_sha256": {
+      "hip/rdna2_seplab.hip": "0a8767f4a34f652e33ccef0351c2117c878d6bfd42db25858f5fa14ac7c396a8",
+      "hip/seplab_hip_cpp.cpp": "0ba60a76d5ccc10e528023bb0e38c8adda156ee36a35de45eaf7e36b320d68b4",
+      "hip/seplab_v2_aux.hip": "bbfce941b4d3fad1053f1b6217ff1e598f47cb650942c26f21c832909cbc33bc",
+      "hip/seplab_v2_bindings.inc": "dc012871f8e4d26be4bd5be0a4ba6752a5a132a0ab0e42e8757827850edad54b",
+      "hip/seplab_v2_norm.hip": "dca37333ea22cc97ccfe5b18121934e1be9b18f5681b87a35eb95984f19bad96",
+      "hip/seplab_v2_projection.hip": "30612e15e7fbb30bc81a1d3de82281daa47eeabf012cfd6acfff361c08098b84",
+      "src/seplab_rdna2_ops.py": "6c78741e6ed9d86358b476d5a9628842a4de4e0a4aacde7febf6654e99318dce",
+      "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+      "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+      "src/seplab_v2_masks.py": "af50885c20e3022698780ad875d7517925863b806ee50ffff8b85e6f5dfa4e7c",
+      "src/seplab_v2_transformer.py": "9a83c5d1e2493a9d6d565a5a9b8e5f6c18748c8fe242f692adf74f88020210c1"
+    },
+    "library_sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+    "snr_db_vs_reference": 67.13186599530621,
+    "logMel_cos": 0.999999981506524,
+    "ablation_flags": {
+      "SEPLAB_TUNABLE": "1",
+      "SEPLAB_QKVG": "1",
+      "SEPLAB_FFN_MODE": "fused",
+      "SEPLAB_ATTN_ADDMM": "1",
+      "SEPLAB_FFN_ADDMM": "1",
+      "SEPLAB_AXIAL_PACK": "1",
+      "SEPLAB_AXIAL_NORM": "1",
+      "SEPLAB_QKVG_ALIGN": "8"
+    },
+    "quality_pass": true
+  }
+}

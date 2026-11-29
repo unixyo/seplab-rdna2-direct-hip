@@ -1,0 +1,20 @@
+{
+  "cross_venv_mel": {
+    "snr_db": 136.56381854855545,
+    "deterministic": true,
+    "finite": true,
+    "binding": "ctypes_pure_hip",
+    "stats": {
+      "hip_bandsplit_batched": 3,
+      "hip_rmsnorm_d192": 52,
+      "hip_qkvg_single_gemm": 24,
+      "hip_d64_flash_multi": 12,
+      "hip_ffn_bias_gelu": 24,
+      "hip_ffn_addmm_residual": 24,
+      "hip_d64_flash_single64": 12,
+      "hip_mask_estimator_batched": 3,
+      "hip_axial_norm_fused": 8,
+      "hip_mel_csr_mask": 2
+    }
+  }
+}

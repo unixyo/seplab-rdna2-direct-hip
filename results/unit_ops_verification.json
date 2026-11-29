@@ -1,0 +1,174 @@
+{
+  "tier": {
+    "name": "AMD Radeon RX 6900 XT",
+    "gcn_arch": "gfx1030",
+    "supported_rdna2": true,
+    "raw_mp_count": 40,
+    "physical_cus": 80,
+    "vram_mib": 16368,
+    "tier": "flagship_80cu",
+    "effective_tier": "flagship_80cu"
+  },
+  "checks": {
+    "rmsnorm_d256": {
+      "max_abs": 0.00390625,
+      "nrmse": 6.656091500190087e-06,
+      "mutation_invalidation_ok": true,
+      "misaligned_view_ok": true,
+      "ctypes_bitwise_equal": true,
+      "autograd_fallback_ok": true
+    },
+    "flash_d64_freq_N62": {
+      "nrmse_mode0": 0.00031413286342285573,
+      "nrmse_mode1": 0.00031413286342285573,
+      "snr_db": 70.06
+    },
+    "flash_d64_time_N1723": {
+      "nrmse_mode0": 0.00031828880310058594,
+      "nrmse_mode1": 0.00031828880310058594,
+      "snr_db": 69.94
+    },
+    "flash_d64_exact_N64": {
+      "nrmse_mode0": 0.0003122448397334665,
+      "nrmse_mode1": 0.0003122448397334665,
+      "snr_db": 70.11
+    },
+    "flash_d64_edge_N65": {
+      "nrmse_mode0": 0.00031300296541303396,
+      "nrmse_mode1": 0.00031300296541303396,
+      "snr_db": 70.09
+    },
+    "flash_d64_edge_N127": {
+      "nrmse_mode0": 0.0003185443638358265,
+      "nrmse_mode1": 0.0003185443638358265,
+      "snr_db": 69.94
+    },
+    "flash_d64_exact_N128": {
+      "nrmse_mode0": 0.0003166726091876626,
+      "nrmse_mode1": 0.0003166726091876626,
+      "snr_db": 69.99
+    },
+    "flash_d64_asym_NQ97_NK62": {
+      "nrmse_mode0": 0.0003101647016592324,
+      "nrmse_mode1": 0.0003101647016592324,
+      "snr_db": 70.17
+    },
+    "flash_d64_asym_NQ61_NK131": {
+      "nrmse_mode0": 0.0003160412306897342,
+      "nrmse_mode1": 0.0003160412306897342,
+      "snr_db": 70.01
+    },
+    "flash_d64_grid_y_chunk_BH66000": {
+      "nrmse_mode0": 0.00030057967524044216,
+      "nrmse_mode1": 0.00030057967524044216,
+      "snr_db": 70.44
+    },
+    "flash_pope_pope_freq_N62": {
+      "nrmse": 0.00031504195067100227,
+      "snr_db": 70.03
+    },
+    "flash_pope_pope_time_N1151": {
+      "nrmse": 0.00032227911287918687,
+      "snr_db": 69.84
+    },
+    "flash_pope_pope_edge_N63": {
+      "nrmse": 0.0003126809315290302,
+      "snr_db": 70.1
+    },
+    "flash_pope_pope_exact_N64": {
+      "nrmse": 0.00032034452306106687,
+      "snr_db": 69.89
+    },
+    "flash_pope_pope_exact_N128": {
+      "nrmse": 0.00031529433908872306,
+      "snr_db": 70.03
+    },
+    "flash_pope_pope_edge_N129": {
+      "nrmse": 0.0003186218091286719,
+      "snr_db": 69.93
+    },
+    "flash_pope_pope_asym_NQ95_NK62": {
+      "nrmse": 0.00030786494608037174,
+      "snr_db": 70.23
+    },
+    "flash_pope_pope_asym_NQ59_NK133": {
+      "nrmse": 0.0003196891339030117,
+      "snr_db": 69.91
+    },
+    "cpp_and_ctypes_boundary_guards": {
+      "all_rejected_cleanly": true,
+      "non_default_stream_equal": true
+    },
+    "full_attention_blocks": {
+      "rope_snr_db": 64.37,
+      "pope_snr_db": 64.36
+    },
+    "batched_62_bands": {
+      "bandsplit_snr_db": 108.84,
+      "mask_estimator_snr_db": 66.84,
+      "mid_band_mutation_invalidation_ok": true
+    },
+    "rmsnorm_multidim": {
+      "d192": {
+        "nrmse": 6.7465080064721406e-06,
+        "pytorch_ms": 0.2044,
+        "hip_ms": 0.0339,
+        "speedup": 6.026
+      },
+      "d384": {
+        "nrmse": 6.647491773037473e-06,
+        "pytorch_ms": 0.5685,
+        "hip_ms": 0.0618,
+        "speedup": 9.203
+      },
+      "d512": {
+        "nrmse": 6.891950306453509e-06,
+        "pytorch_ms": 0.9437,
+        "hip_ms": 0.0804,
+        "speedup": 11.738
+      }
+    },
+    "mcv_roformer_variants": {
+      "standalone_6stem_me_snr_db": 84.97,
+      "bs_roformer_6stem_d384_snr_db": 59.78,
+      "partial_active_stem_ids_tensor_ok": true,
+      "inference_mode_ok": true,
+      "padded_bandsplit_nan_isolated": true
+    },
+    "cross_venv_audio_separator_smoke": {
+      "passed": true,
+      "venv": "~/DevSpace/sep-lab/.venv-vr/bin/python"
+    }
+  },
+  "microbench_ms": {
+    "rmsnorm_d256": {
+      "pytorch_ms": 0.7415,
+      "hip_ms": 0.07,
+      "speedup": 10.594
+    },
+    "flash_d64_freq_N62": {
+      "mode0_ms": 0.6831,
+      "mode1_ms": 0.7045,
+      "bm128_forced_ms": 1.3217
+    },
+    "flash_d64_time_N1723": {
+      "mode0_ms": 24.2534,
+      "mode1_ms": 26.6055,
+      "bm128_forced_ms": 24.2534
+    },
+    "flash_pope_pope_freq_N62": {
+      "hip_ms": 1.0729
+    },
+    "flash_pope_pope_time_N1151": {
+      "hip_ms": 17.0465
+    },
+    "batched_62_bands": {
+      "bandsplit_pt_ms": 3.4827,
+      "bandsplit_batched_ms": 1.6675,
+      "bandsplit_speedup": 2.089,
+      "mask_est_pt_ms": 10.8678,
+      "mask_est_batched_ms": 9.2565,
+      "mask_est_speedup": 1.174
+    }
+  }
+}

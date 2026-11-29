@@ -1,0 +1,176 @@
+{
+  "track_duration_sec": 226.396,
+  "sample_rate": 44100,
+  "tier": {
+    "name": "AMD Radeon RX 6900 XT",
+    "gcn_arch": "gfx1030",
+    "supported_rdna2": true,
+    "raw_mp_count": 40,
+    "physical_cus": 80,
+    "vram_mib": 16368,
+    "tier": "flagship_80cu",
+    "effective_tier": "flagship_80cu"
+  },
+  "initial_gpu_telemetry": {
+    "vram_used_mib": 16.46,
+    "edge_temp_c": 47.0,
+    "active_sclk": "0: 500Mhz *"
+  },
+  "models": {
+    "deeffect": {
+      "base_label": "triton_flash_rdna2_matched_no_ckpt",
+      "matched_use_torch_checkpoint": false,
+      "yaml_had_use_torch_checkpoint": true,
+      "raw_yaml_ckpt_on_base_sec": 37.2478,
+      "speedup_vs_raw_yaml_base": 2.0847,
+      "base_batch_size": 1,
+      "hip_batch_size": 1,
+      "abba_base_sec": [
+        37.3466,
+        37.459
+      ],
+      "abba_hip_sec": [
+        17.8485,
+        17.8863
+      ],
+      "base_mean_sec": 37.4028,
+      "hip_mean_sec": 17.8674,
+      "hip_matched_bs_sec": 17.8674,
+      "upstream_triton_pope_full_sec": null,
+      "upstream_triton_pope_peak_vram_mib": null,
+      "speedup_vs_upstream_triton_pope": null,
+      "speedup_vs_base": 2.0934,
+      "speedup_vs_historical_readme": 2.8935,
+      "realtime_factor": 12.67,
+      "full_song_snr_db_pair1": 68.914,
+      "full_song_snr_db_pair2": 68.914,
+      "full_song_snr_db": 68.914,
+      "full_song_logmel_cos": 0.99999998,
+      "raw_pre_nan_to_num_nonfinite_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "repeat_bitwise_identical": true,
+      "repeat_max_abs_diff": 0.0,
+      "isolated_base_peak_vram_mib": 1798.3,
+      "isolated_hip_peak_vram_mib": 1602.6,
+      "gpu_telemetry_before": {
+        "vram_used_mib": 638.65,
+        "edge_temp_c": 57.0,
+        "active_sclk": "S: 0Mhz *"
+      },
+      "gpu_telemetry_after": {
+        "vram_used_mib": 1351.91,
+        "edge_temp_c": 65.0,
+        "active_sclk": "1: 2620Mhz *"
+      }
+    },
+    "karaoke_fb": {
+      "base_label": "triton_flash_rdna2_matched_no_ckpt",
+      "matched_use_torch_checkpoint": false,
+      "yaml_had_use_torch_checkpoint": false,
+      "raw_yaml_ckpt_on_base_sec": null,
+      "speedup_vs_raw_yaml_base": null,
+      "base_batch_size": 2,
+      "hip_batch_size": 2,
+      "abba_base_sec": [
+        78.0885,
+        78.109
+      ],
+      "abba_hip_sec": [
+        37.6486,
+        37.6112
+      ],
+      "base_mean_sec": 78.0987,
+      "hip_mean_sec": 37.6299,
+      "hip_matched_bs_sec": 37.6299,
+      "upstream_triton_pope_full_sec": null,
+      "upstream_triton_pope_peak_vram_mib": null,
+      "speedup_vs_upstream_triton_pope": null,
+      "speedup_vs_base": 2.0754,
+      "speedup_vs_historical_readme": 2.3333,
+      "realtime_factor": 6.02,
+      "full_song_snr_db_pair1": 72.711,
+      "full_song_snr_db_pair2": 72.711,
+      "full_song_snr_db": 72.711,
+      "full_song_logmel_cos": 0.99999999,
+      "raw_pre_nan_to_num_nonfinite_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "repeat_bitwise_identical": true,
+      "repeat_max_abs_diff": 0.0,
+      "isolated_base_peak_vram_mib": 3063.1,
+      "isolated_hip_peak_vram_mib": 2657.5,
+      "gpu_telemetry_before": {
+        "vram_used_mib": 650.09,
+        "edge_temp_c": 57.0,
+        "active_sclk": "S: 0Mhz *"
+      },
+      "gpu_telemetry_after": {
+        "vram_used_mib": 836.73,
+        "edge_temp_c": 67.0,
+        "active_sclk": "1: 2610Mhz *"
+      }
+    },
+    "solovoice_pope": {
+      "base_label": "amp_nonfused_pope_chunked_sdpa",
+      "matched_use_torch_checkpoint": false,
+      "yaml_had_use_torch_checkpoint": false,
+      "raw_yaml_ckpt_on_base_sec": null,
+      "speedup_vs_raw_yaml_base": null,
+      "base_batch_size": 1,
+      "hip_batch_size": 1,
+      "abba_base_sec": [
+        62.3124,
+        62.3577
+      ],
+      "abba_hip_sec": [
+        17.9306,
+        17.9528
+      ],
+      "base_mean_sec": 62.335,
+      "hip_mean_sec": 17.9417,
+      "hip_matched_bs_sec": 17.9417,
+      "upstream_triton_pope_full_sec": 41.9158,
+      "upstream_triton_pope_peak_vram_mib": 1165.4,
+      "speedup_vs_upstream_triton_pope": 2.3362,
+      "speedup_vs_base": 3.4743,
+      "speedup_vs_historical_readme": null,
+      "realtime_factor": 12.62,
+      "full_song_snr_db_pair1": 70.587,
+      "full_song_snr_db_pair2": 70.587,
+      "full_song_snr_db": 70.587,
+      "full_song_logmel_cos": 0.99999998,
+      "raw_pre_nan_to_num_nonfinite_counts": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "repeat_bitwise_identical": true,
+      "repeat_max_abs_diff": 0.0,
+      "isolated_base_peak_vram_mib": 2455.8,
+      "isolated_hip_peak_vram_mib": 1440.3,
+      "gpu_telemetry_before": {
+        "vram_used_mib": 650.72,
+        "edge_temp_c": 59.0,
+        "active_sclk": "S: 0Mhz *"
+      },
+      "gpu_telemetry_after": {
+        "vram_used_mib": 683.46,
+        "edge_temp_c": 67.0,
+        "active_sclk": "1: 2610Mhz *"
+      }
+    }
+  },
+  "final_gpu_telemetry": {
+    "vram_used_mib": 841.32,
+    "edge_temp_c": 56.0,
+    "active_sclk": "S: 0Mhz *"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "confirmed_suspended_idle_accepted": true,
+  "active_unreadable_rejected": true,
+  "pending_runtime_usage_rejected": true,
+  "active_busy_rejected": true
+}

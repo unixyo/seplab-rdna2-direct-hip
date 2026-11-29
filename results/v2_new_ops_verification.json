@@ -1,0 +1,92 @@
+{
+  "binding": "module",
+  "dimensions": {
+    "192": {
+      "ctypes_bitwise_equal": true,
+      "axial_nrmse": 0.0
+    },
+    "256": {
+      "ctypes_bitwise_equal": true,
+      "axial_nrmse": 1.0885204346777755e-06
+    },
+    "384": {
+      "ctypes_bitwise_equal": true,
+      "axial_nrmse": 0.0
+    },
+    "512": {
+      "ctypes_bitwise_equal": true,
+      "axial_nrmse": 0.0
+    }
+  },
+  "packed": {
+    "1": {
+      "rope_identical": true,
+      "pope_identical": true,
+      "ctypes_identical": true
+    },
+    "4": {
+      "rope_identical": true,
+      "pope_identical": true,
+      "ctypes_identical": true
+    },
+    "8": {
+      "rope_identical": true,
+      "pope_identical": true,
+      "ctypes_identical": true
+    }
+  },
+  "transformer_cpp_ctypes": {
+    "192": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_d64_flash_multi",
+      "hip_dispatch_calls": 2
+    },
+    "256": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_d64_flash_multi",
+      "hip_dispatch_calls": 2
+    },
+    "384": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_d64_flash_multi",
+      "hip_dispatch_calls": 2
+    },
+    "512": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_d64_flash_multi",
+      "hip_dispatch_calls": 2
+    }
+  },
+  "transformer_pope_cpp_ctypes": {
+    "192": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_pope_flash_multi",
+      "hip_dispatch_calls": 2
+    },
+    "256": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_pope_flash_multi",
+      "hip_dispatch_calls": 2
+    },
+    "384": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_pope_flash_multi",
+      "hip_dispatch_calls": 2
+    },
+    "512": {
+      "bitwise_equal": true,
+      "finite": true,
+      "hip_dispatch": "hip_pope_flash_multi",
+      "hip_dispatch_calls": 2
+    }
+  },
+  "invalid_contracts_rejected": true,
+  "pass": true
+}

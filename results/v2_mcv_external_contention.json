@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "classification": "external_cpu_contention; pipeline timings are not acceptance evidence",
+  "source_report": "results/v1_vs_v2_mcv_abba.json",
+  "artifact_root": "results/v2_mcv_abba_artifacts/run_1795906233730383272",
+  "benchmark_job_id": "2cf2097f-ff11-475b-88c7-52ec109ec9da",
+  "external_build": {
+    "command": "cargo build --profile release-local -p mixdog-cli --bin mixdogd",
+    "pid": 1029655,
+    "parent_pid": 1029654,
+    "ancestor_language_server_pid": 925964,
+    "creation_time_utc": "2026-11-28T22:52:19.820Z",
+    "cwd": "/mnt/kioxia/mixdog-v150-keychain-fix/src/native/core",
+    "output_root": "/mnt/kioxia/mixdog-v150-keychain-fix/target",
+    "systemd_unit": "app-antigravity-925803.scope",
+    "compiler_flags": [
+      "opt-level=3",
+      "codegen-units=64"
+    ],
+    "observed_compiler": {
+      "pid": 1048474,
+      "crate": "mixdog_mcp",
+      "cpu_time_sec": 61.41,
+      "creation_time_utc": "2026-11-28T22:53:53.290Z",
+      "note": "Observed with additional rustc children active; lifetime CPU time is not a per-leg utilization measurement."
+    },
+    "unrelated_processes_modified": false
+  },
+  "correlation": {
+    "timestamp_source": "stdout.log modifiedAt immediately after each subprocess return; starts derived from recorded elapsed times",
+    "legs": [
+      {
+        "label": "warm_v1",
+        "version": "v1",
+        "end_utc": "2026-11-28T22:51:57.655Z",
+        "elapsed_sec": 20.1103
+      },
+      {
+        "label": "warm_v2",
+        "version": "v2",
+        "end_utc": "2026-11-28T22:52:07.980Z",
+        "elapsed_sec": 10.3246
+      },
+      {
+        "label": "A1",
+        "version": "v1",
+        "approx_start_utc": "2026-11-28T22:52:07.982Z",
+        "end_utc": "2026-11-28T22:52:21.078Z",
+        "elapsed_sec": 13.096427469994524
+      },
+      {
+        "label": "B1",
+        "version": "v2",
+        "approx_start_utc": "2026-11-28T22:52:21.079Z",
+        "end_utc": "2026-11-28T22:52:38.147Z",
+        "elapsed_sec": 17.06825635700079
+      },
+      {
+        "label": "B2",
+        "version": "v2",
+        "approx_start_utc": "2026-11-28T22:52:38.149Z",
+        "end_utc": "2026-11-28T22:52:56.400Z",
+        "elapsed_sec": 18.251042891992256
+      },
+      {
+        "label": "A2",
+        "version": "v1",
+        "approx_start_utc": "2026-11-28T22:52:56.401Z",
+        "end_utc": "2026-11-28T22:53:26.532Z",
+        "elapsed_sec": 30.13058035299764
+      }
+    ],
+    "inference": "The build began about 1.26s before A1 ended, after the 10.3246s candidate warmup. B1/B2/A2 overlapped the build; closing v1 slowed to 30.1306s. This strongly supports external CPU contention rather than a v2-specific regression. Quiet rerun is required."
+  },
+  "pressure_samples": [
+    {
+      "uptime_sec": 67017.99,
+      "cpu_psi_some_avg10_pct": 36.68,
+      "cpu_psi_some_avg60_pct": 34.27,
+      "load_1m": 23.36,
+      "load_5m": 13.48,
+      "runnable_tasks": 25,
+      "memory_available_pct": 67.08,
+      "memory_available_bytes": 43707801600,
+      "memory_psi_some_avg10_pct": 0.17,
+      "io_psi_some_avg10_pct": 0
+    },
+    {
+      "uptime_sec": 67056.42,
+      "cpu_psi_some_avg10_pct": 18.64,
+      "cpu_psi_some_avg60_pct": 30.37,
+      "load_1m": 22.34,
+      "load_5m": 14.5,
+      "runnable_tasks": 4,
+      "memory_available_pct": 69.1,
+      "memory_available_bytes": 45023358976,
+      "memory_psi_some_avg10_pct": 0.08,
+      "io_psi_some_avg10_pct": 0
+    }
+  ],
+  "midside": {
+    "v1_sec": [
+      13.096427469994524,
+      30.13058035299764
+    ],
+    "v2_sec": [
+      17.06825635700079,
+      18.251042891992256
+    ],
+    "v1_mean_sec": 21.613503911496082,
+    "v2_mean_sec": 17.659649624496524,
+    "strict_core_parity_by_field": {
+      "duration_sec": true,
+      "sample_rate": true,
+      "loudness": true,
+      "stereo_overall": true,
+      "tempo": true,
+      "harmony": true,
+      "low_end_forensics": true,
+      "spectral_6band_pct": true,
+      "structural_boundary_candidates_sec": true
+    },
+    "quality_pass": true,
+    "artifacts_each_leg": {
+      "figures": 3,
+      "listening_mp3": 12,
+      "vocal_mp3": 7
+    },
+    "v2_latency_target_sec": 12.5,
+    "v2_latency_target_met": false,
+    "performance_valid": false
+  },
+  "hip": {
+    "complete": false,
+    "warm_v1_sec": 59.824,
+    "performance_valid": false
+  },
+  "pre_contention_chunks": {
+    "complete": true,
+    "performance_valid": true,
+    "validity_basis": "Both architecture ABBA blocks and independent references finished before midside warm_v1, which finished at22:51:57.655Z; external build began22:52:19.820Z.",
+    "architectures": {
+      "bs_roformer_6stem_d384": {
+        "v1_sec": [
+          0.33805547200609,
+          0.3368059119966347
+        ],
+        "v2_sec": [
+          0.25976821398944594,
+          0.2597173149988521
+        ],
+        "v1_mean_sec": 0.33743069200136233,
+        "v2_mean_sec": 0.259742764494149,
+        "v1_peak_vram_mib": 4297.6474609375,
+        "v2_peak_vram_mib": 2572.4638671875,
+        "quality_pass": true,
+        "quality_gates": {
+          "identical_seeded_inputs": true,
+          "identical_seeded_weights": true,
+          "raw_nonfinite_zero": true,
+          "raw_hooks_fired": true,
+          "within_process_deterministic": true,
+          "v1_process_repeat_deterministic": true,
+          "v2_process_repeat_deterministic": true,
+          "v2_snr_vs_v1_ge_57db": true,
+          "v2_snr_vs_fp16_sdpa_ge_57db": true
+        },
+        "snr_vs_fp16_sdpa_db": 57.304198555110446,
+        "repeat_max_abs": 0,
+        "performance_goals": {
+          "v2_faster_than_v1": true,
+          "v2_at_least_2pct_faster": true,
+          "v2_latency_target_sec": 0.328,
+          "v2_latency_target_met": true,
+          "v2_peak_vram_lower_than_v1": true,
+          "v2_peak_vram_below_4319mib": true,
+          "v2_peak_vram_below_2600mib": true
+        }
+      },
+      "mel_band_roformer_d384": {
+        "v1_sec": [
+          0.23025081800005864,
+          0.23006313999940176
+        ],
+        "v2_sec": [
+          0.17357428499963135,
+          0.17315789801068604
+        ],
+        "v1_mean_sec": 0.2301569789997302,
+        "v2_mean_sec": 0.1733660915051587,
+        "v1_peak_vram_mib": 1243.1142578125,
+        "v2_peak_vram_mib": 1285.56103515625,
+        "quality_pass": true,
+        "quality_gates": {
+          "identical_seeded_inputs": true,
+          "identical_seeded_weights": true,
+          "raw_nonfinite_zero": true,
+          "raw_hooks_fired": true,
+          "within_process_deterministic": true,
+          "v1_process_repeat_deterministic": true,
+          "v2_process_repeat_deterministic": true,
+          "v2_snr_vs_v1_ge_57db": true,
+          "v2_snr_vs_fp16_sdpa_ge_57db": true
+        },
+        "snr_vs_fp16_sdpa_db": 57.00974407917261,
+        "repeat_max_abs": 0,
+        "performance_goals": {
+          "v2_faster_than_v1": true,
+          "v2_at_least_2pct_faster": true,
+          "v2_latency_target_sec": 0.215,
+          "v2_latency_target_met": true,
+          "v2_peak_vram_lower_than_v1": false
+        }
+      }
+    }
+  },
+  "cancellation": {
+    "requested_by": "root",
+    "utc": "2026-11-28T22:54:53Z",
+    "scope": "Only our contaminated MCV durable job and its descendants",
+    "external_processes_touched": false,
+    "post_cancel_rx6900xt_vram_mib": 16.39,
+    "source": "Root agent's observed cancellation and GPU telemetry"
+  },
+  "next_actions": [
+    "Read-only monitor external cargo PID1029655 at about45s intervals; do not stop unrelated processes.",
+    "Wait for external build exit and low CPU pressure before final reruns.",
+    "./.venv/bin/python -B bench/bench_mcv_e2e.py --compare-root /tmp/seplab_v1_floor --sections midside hip",
+    "Root will also rerun fullsong for the final frozen source bundle."
+  ],
+  "monitor_resolution": {
+    "observed_at_utc": "2026-11-28T22:59:47.671Z",
+    "original_cargo_absent_across_two_checks": true,
+    "approximate_gap_between_absence_checks_sec": 58.46,
+    "cargo_process_count": 0,
+    "rustc_process_count": 0,
+    "cpu_psi_some_avg10_pct": 2.1,
+    "cpu_psi_some_avg60_pct": 4.63,
+    "load_1m": 5.51,
+    "runnable_tasks": 2,
+    "memory_available_pct": 76.4,
+    "memory_psi_some_avg10_pct": 0,
+    "io_psi_some_avg10_pct": 0,
+    "status": "External build exited; CPU pressure settled enough for root to start serial reruns.",
+    "external_processes_modified": false
+  }
+}

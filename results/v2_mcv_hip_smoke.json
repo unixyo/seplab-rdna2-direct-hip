@@ -1,0 +1,36 @@
+{
+  "elapsed_sec": 35.12467630401079,
+  "vocal_forensics": {
+    "backend": "seplab_hip_solovoice",
+    "model_checkpoint": "BS-PF-SV_V2.ckpt",
+    "inference_elapsed_sec": 28.375,
+    "peak_vram_mib": 1548.3,
+    "raw_nonfinite": 0,
+    "raw_forward_calls": 50,
+    "vocal_to_residual_inst_db": -2.13,
+    "residual_note": "mix_minus_lead_vocal_estimate",
+    "tier": "flagship_80cu",
+    "total_stage_wall_sec": 30.625,
+    "sysfs_gate": {
+      "card": "card1",
+      "used_mib": 16.39,
+      "used_pct": 0.1,
+      "runtime_status": "suspended",
+      "runtime_status_after": "suspended",
+      "runtime_usage": 0,
+      "gpu_busy_read_error": "OSError(16, 'Device or resource busy')",
+      "gpu_busy_source": "confirmed_runtime_suspended",
+      "gpu_busy_pct": 0
+    }
+  },
+  "artifact_counts": {
+    "figures": 3,
+    "listening_mp3": 12,
+    "vocal_mp3": 7
+  },
+  "harmony_inst_only_present": true,
+  "harmony_inst_only_top_key": {
+    "key": "E Minor",
+    "r": 0.7185
+  }
+}

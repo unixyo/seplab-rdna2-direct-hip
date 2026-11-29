@@ -1,0 +1,74 @@
+{
+  "librdna2_seplab_sha256": "008b34002cdc224b74275fc3ccdb7c2cd5af0355b0343c71d745b7b326f283c1",
+  "mcv_v2_stage1_synthetic_chunk_abba": {
+    "bs_roformer_6stem_d384": {
+      "benchmark_type": "synthetic_11s_chunk_isolated_abba_vs_sdpa",
+      "abba_base_sec": [
+        0.938,
+        0.9388
+      ],
+      "abba_hip_sec": [
+        0.3349,
+        0.3355
+      ],
+      "base_mean_sec": 0.9384,
+      "hip_mean_sec": 0.3352,
+      "speedup": 2.799,
+      "isolated_base_peak_vram_mib": 2451.8,
+      "isolated_hip_peak_vram_mib": 4318.5,
+      "snr_db_vs_fp16_sdpa": 57.34,
+      "repeat_sha256_identical": true
+    },
+    "mel_band_roformer_d384": {
+      "benchmark_type": "synthetic_11s_chunk_isolated_abba_vs_sdpa",
+      "abba_base_sec": [
+        0.6656,
+        0.6663
+      ],
+      "abba_hip_sec": [
+        0.2299,
+        0.2303
+      ],
+      "base_mean_sec": 0.666,
+      "hip_mean_sec": 0.2301,
+      "speedup": 2.894,
+      "isolated_base_peak_vram_mib": 1780.1,
+      "isolated_hip_peak_vram_mib": 1244.8,
+      "snr_db_vs_fp16_sdpa": 57.04,
+      "repeat_sha256_identical": true
+    }
+  },
+  "mcv_v1_analyze_track_abba": {
+    "track_duration_sec": 314.471,
+    "abba_orig_midside_sec": [
+      19.722,
+      19.479
+    ],
+    "abba_fast_midside_sec": [
+      13.677,
+      13.909
+    ],
+    "orig_midside_mean_sec": 19.601,
+    "fast_midside_mean_sec": 13.793,
+    "fast_midside_speedup_vs_orig": 1.421,
+    "fast_hip_pope_runs_sec": [
+      43.496,
+      42.498
+    ],
+    "fast_hip_pope_mean_sec": 42.997,
+    "hip_net_delta_vs_fast_midside_sec": 29.204,
+    "hip_vocal_inference_sec": 28.412,
+    "hip_vocal_stage_wall_sec": 28.737,
+    "hip_vocal_peak_vram_mib": 1513.4,
+    "dsp_core_metrics_parity_midside": true,
+    "dsp_core_metrics_parity_hip": true,
+    "full_mix_top_key": {
+      "key": "E Minor",
+      "r": 0.7524
+    },
+    "residual_inst_top_key": {
+      "key": "E Minor",
+      "r": 0.7185
+    }
+  }
+}

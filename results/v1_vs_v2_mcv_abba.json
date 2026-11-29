@@ -1,0 +1,1868 @@
+{
+  "schema_version": 2,
+  "identity": {
+    "v1_root": "/tmp/seplab_v1_floor",
+    "v2_root": "<worktree>/seplab-rdna2-direct-hip",
+    "source_snapshots": {
+      "v1": {
+        "src/seplab_rdna2_ops.py": "bc818054dcba3cb3fa33dc2581da65ad2951dd66cdd90fdef06fafbe8915b88c",
+        "src/mcv_fast_pipeline.py": "a36d82d799807741b40d464f070fd0b97bfac4ea95fa260d7ca02b6e3516d7f1",
+        "mcv/analyze_track.py": "127fb8a213ad0f585f5a7fee5db2ef30a678355143afeb69c2078c2633a11aa1",
+        "hip/librdna2_seplab.so": "5e9413a08af4efe4efacbd7660671318914f666d92cb7834b823134188c3ad02",
+        "src/msst-main/models/bs_roformer/bs_roformer.py": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4",
+        "src/msst-main/models/bs_roformer/mel_band_roformer.py": "a28fce62020faad6461176660e012cf5799ae8a26c76fe4b2bc636f5b44b9fc5",
+        "hip/seplab_hip_cpp.cpython-312-x86_64-linux-gnu.so": "16c4778fd58f8dfaee10f506bbb10b3d5fdf037f4352b7a3f14d80c124e988be"
+      },
+      "v2": {
+        "src/seplab_rdna2_ops.py": "0d35d4b7659514a5c98005981434400883b21cbf63e97eb873de3dc037d6630f",
+        "src/mcv_fast_pipeline.py": "96e2f0fd2cfaf0d05c1138ee0d984e6df683cb93cfa4f1e5a52101dfc5e2a0f5",
+        "mcv/analyze_track.py": "f644ec9473d268f47d4161ca12d0571b71a489d8873e289e8a09467fe3799b12",
+        "hip/librdna2_seplab.so": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39",
+        "src/msst-main/models/bs_roformer/bs_roformer.py": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4",
+        "src/msst-main/models/bs_roformer/mel_band_roformer.py": "a28fce62020faad6461176660e012cf5799ae8a26c76fe4b2bc636f5b44b9fc5",
+        "src/seplab_v2_axial.py": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618",
+        "src/seplab_v2_bindings.py": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999",
+        "src/seplab_v2_masks.py": "5d07b7fc94e3d719461542e46b89e5ad9ff392e0e202bb2aa375f6158344a907",
+        "src/seplab_v2_transformer.py": "585d9bd57cf913f45e8d0298d52acccd1c01f3454b1d91e01861e91ad7e791c2",
+        "hip/seplab_hip_cpp.cpython-312-x86_64-linux-gnu.so": "dc35707521108a920760addaf14395f3a8ea31afc8bf00722ed622987cf56c13",
+        "hip/tuning/gfx1030_80cu.csv": "f0eeb92e94421b4edc5ceecee0052b16ab2462090ab320c679139ed51d1860b2"
+      }
+    },
+    "worker_sha256": "6ea85e456b126c7b3424d05bc46f79535d7dd9d3f0497444cff9160109f411c3",
+    "harness_sha256": "e556a5f2fa067aba925180fe1c1ce94c1db28f86713c93482956a238d9209eaa",
+    "track_sha256": "d2eb5eaa5c7d60a25f4087f7cf0806b77ee681f46fab051c334b7ab0add387ed",
+    "execution_flags_sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+  },
+  "sections": {
+    "chunks": {
+      "architectures": {
+        "bs_roformer_6stem_d384": {
+          "legs": {
+            "A1": {
+              "root": "/tmp/seplab_v1_floor",
+              "architecture": "bs_roformer_6stem_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "58fbbd5cb7ca3fa84485186c36264eb692abd603b1fd09948de92e9520765dd5",
+              "import_origins": {
+                "ops": "/tmp/seplab_v1_floor/src/seplab_rdna2_ops.py",
+                "bs_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.3347769569954835,
+                0.338633827996091,
+                0.33805547200609
+              ],
+              "cuda_ms_samples": [
+                334.7236328125,
+                338.577392578125,
+                337.9985046386719
+              ],
+              "sec": 0.33805547200609,
+              "cuda_ms": 337.9985046386719,
+              "peak_vram_mib": 4297.6474609375,
+              "output_shape": [
+                1,
+                6,
+                2,
+                485100
+              ],
+              "output_sha256": "c09d3b76874b0c80b25f648d709ff1faacb080205b5023381f6d3cf977003ec5",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_rmsnorm_d384": 132,
+                "hip_d64_flash_multi": 32,
+                "hip_d64_flash_single64": 32,
+                "hip_multistem_me_s6": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "A1",
+              "version": "v1",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/bs_roformer_6stem_d384/A1/output.npy"
+            },
+            "B1": {
+              "root": "<worktree>/seplab-rdna2-direct-hip",
+              "architecture": "bs_roformer_6stem_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "58fbbd5cb7ca3fa84485186c36264eb692abd603b1fd09948de92e9520765dd5",
+              "import_origins": {
+                "ops": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                "bs_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.25362613100151066,
+                0.25976821398944594,
+                0.2604405890015187
+              ],
+              "cuda_ms_samples": [
+                253.58181762695312,
+                259.7235107421875,
+                260.3883056640625
+              ],
+              "sec": 0.25976821398944594,
+              "cuda_ms": 259.7235107421875,
+              "peak_vram_mib": 2572.4638671875,
+              "output_shape": [
+                1,
+                6,
+                2,
+                485100
+              ],
+              "output_sha256": "4a937a5a86213d6c738f6021c8b41771edd901c9f238e076607675712986f055",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_axial_single_pack_view": 64,
+                "hip_axial_norm_fused": 64,
+                "hip_d64_flash_multi": 32,
+                "hip_rmsnorm_d384": 68,
+                "hip_d64_flash_single64": 32,
+                "hip_multistem_me_s6": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "B1",
+              "version": "v2",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/bs_roformer_6stem_d384/B1/output.npy"
+            },
+            "B2": {
+              "root": "<worktree>/seplab-rdna2-direct-hip",
+              "architecture": "bs_roformer_6stem_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "58fbbd5cb7ca3fa84485186c36264eb692abd603b1fd09948de92e9520765dd5",
+              "import_origins": {
+                "ops": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                "bs_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.25326977399527095,
+                0.2597173149988521,
+                0.2603933600039454
+              ],
+              "cuda_ms_samples": [
+                253.22544860839844,
+                259.67645263671875,
+                260.3522033691406
+              ],
+              "sec": 0.2597173149988521,
+              "cuda_ms": 259.67645263671875,
+              "peak_vram_mib": 2572.4638671875,
+              "output_shape": [
+                1,
+                6,
+                2,
+                485100
+              ],
+              "output_sha256": "4a937a5a86213d6c738f6021c8b41771edd901c9f238e076607675712986f055",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_axial_single_pack_view": 64,
+                "hip_axial_norm_fused": 64,
+                "hip_d64_flash_multi": 32,
+                "hip_rmsnorm_d384": 68,
+                "hip_d64_flash_single64": 32,
+                "hip_multistem_me_s6": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "B2",
+              "version": "v2",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/bs_roformer_6stem_d384/B2/output.npy"
+            },
+            "A2": {
+              "root": "/tmp/seplab_v1_floor",
+              "architecture": "bs_roformer_6stem_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "58fbbd5cb7ca3fa84485186c36264eb692abd603b1fd09948de92e9520765dd5",
+              "import_origins": {
+                "ops": "/tmp/seplab_v1_floor/src/seplab_rdna2_ops.py",
+                "bs_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.33049174898769706,
+                0.3376315249915933,
+                0.3368059119966347
+              ],
+              "cuda_ms_samples": [
+                330.4478759765625,
+                337.5908508300781,
+                336.75653076171875
+              ],
+              "sec": 0.3368059119966347,
+              "cuda_ms": 336.75653076171875,
+              "peak_vram_mib": 4297.6474609375,
+              "output_shape": [
+                1,
+                6,
+                2,
+                485100
+              ],
+              "output_sha256": "c09d3b76874b0c80b25f648d709ff1faacb080205b5023381f6d3cf977003ec5",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_rmsnorm_d384": 132,
+                "hip_d64_flash_multi": 32,
+                "hip_d64_flash_single64": 32,
+                "hip_multistem_me_s6": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "A2",
+              "version": "v1",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/bs_roformer_6stem_d384/A2/output.npy"
+            }
+          },
+          "fp16_sdpa_reference": {
+            "root": "<worktree>/seplab-rdna2-direct-hip",
+            "architecture": "bs_roformer_6stem_d384",
+            "backend": "fp16_sdpa",
+            "seed": 20261129,
+            "input_seed": 20261130,
+            "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+            "model_state_sha256": "58fbbd5cb7ca3fa84485186c36264eb692abd603b1fd09948de92e9520765dd5",
+            "import_origins": {
+              "ops": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+              "bs_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+              "mel_band_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+              "attend": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py"
+            },
+            "wall_sec_samples": [
+              0.9367265250039054,
+              0.935256336000748,
+              0.9366385159955826
+            ],
+            "cuda_ms_samples": [
+              936.68017578125,
+              935.1968994140625,
+              936.5925903320312
+            ],
+            "sec": 0.9366385159955826,
+            "cuda_ms": 936.5925903320312,
+            "peak_vram_mib": 2430.0712890625,
+            "output_shape": [
+              1,
+              6,
+              2,
+              485100
+            ],
+            "output_sha256": "0efd7c7dd43856b17afc7393926666c0562eea24cc7d58cac2c4256db4cd69cf",
+            "output_nonfinite": 0,
+            "warm_raw_nonfinite": 0,
+            "warm_raw_calls": 1,
+            "raw_nonfinite": 0,
+            "raw_forward_calls": 3,
+            "within_process_repeat_max_abs": 0.0,
+            "hip_stats": {},
+            "torch_version": "2.11.0+rocm10.0.0",
+            "torch_num_threads": 16,
+            "label": "reference_fp16_sdpa",
+            "version": "v2",
+            "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/bs_roformer_6stem_d384/reference_fp16_sdpa/output.npy"
+          },
+          "v1_abba_sec": [
+            0.33805547200609,
+            0.3368059119966347
+          ],
+          "v2_abba_sec": [
+            0.25976821398944594,
+            0.2597173149988521
+          ],
+          "v1_mean_sec": 0.33743069200136233,
+          "v2_mean_sec": 0.259742764494149,
+          "speedup_v2_over_v1": 1.2990956366330786,
+          "v1_peak_vram_mib": 4297.6474609375,
+          "v2_peak_vram_mib": 2572.4638671875,
+          "v1_vs_v2_pairs": [
+            {
+              "snr_db": 57.38604592349201,
+              "max_abs_diff": 0.000180169939994812,
+              "bitwise_identical": false
+            },
+            {
+              "snr_db": 57.38604592349201,
+              "max_abs_diff": 0.000180169939994812,
+              "bitwise_identical": false
+            }
+          ],
+          "fp16_sdpa_vs_v2_pairs": [
+            {
+              "snr_db": 57.304198555110446,
+              "max_abs_diff": 0.00017811357975006104,
+              "bitwise_identical": false
+            },
+            {
+              "snr_db": 57.304198555110446,
+              "max_abs_diff": 0.00017811357975006104,
+              "bitwise_identical": false
+            }
+          ],
+          "repeat_v1": {
+            "snr_db": 335.69065940363953,
+            "max_abs_diff": 0.0,
+            "bitwise_identical": true,
+            "sha256_identical": true
+          },
+          "repeat_v2": {
+            "snr_db": 335.69066022185064,
+            "max_abs_diff": 0.0,
+            "bitwise_identical": true,
+            "sha256_identical": true
+          },
+          "quality_gates": {
+            "identical_seeded_inputs": true,
+            "identical_seeded_weights": true,
+            "raw_nonfinite_zero": true,
+            "raw_hooks_fired": true,
+            "within_process_deterministic": true,
+            "v1_process_repeat_deterministic": true,
+            "v2_process_repeat_deterministic": true,
+            "v2_snr_vs_v1_ge_57db": true,
+            "v2_snr_vs_fp16_sdpa_ge_57db": true
+          },
+          "quality_pass": true,
+          "performance_goals": {
+            "v2_faster_than_v1": true,
+            "v2_at_least_2pct_faster": true,
+            "v2_latency_target_sec": 0.328,
+            "v2_latency_target_met": true,
+            "v2_peak_vram_lower_than_v1": true,
+            "v2_peak_vram_below_4319mib": true,
+            "v2_peak_vram_below_2600mib": true
+          }
+        },
+        "mel_band_roformer_d384": {
+          "legs": {
+            "A1": {
+              "root": "/tmp/seplab_v1_floor",
+              "architecture": "mel_band_roformer_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "4a0a5f5c83ebf053de7e39c65578cdd773ba4c667bc014391bb8b92ef6599be6",
+              "import_origins": {
+                "ops": "/tmp/seplab_v1_floor/src/seplab_rdna2_ops.py",
+                "bs_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.22272306399827357,
+                0.23025081800005864,
+                0.2306314960005693
+              ],
+              "cuda_ms_samples": [
+                222.66966247558594,
+                230.19427490234375,
+                230.5836944580078
+              ],
+              "sec": 0.23025081800005864,
+              "cuda_ms": 230.19427490234375,
+              "peak_vram_mib": 1243.1142578125,
+              "output_shape": [
+                1,
+                2,
+                484864
+              ],
+              "output_sha256": "f92ede3f684251445082030707df08530cefa36012443e9b60b8df686e387f10",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_rmsnorm_d384": 144,
+                "hip_d64_flash_multi": 24,
+                "hip_d64_flash_single64": 24,
+                "hip_mask_estimator_batched": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "A1",
+              "version": "v1",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/mel_band_roformer_d384/A1/output.npy"
+            },
+            "B1": {
+              "root": "<worktree>/seplab-rdna2-direct-hip",
+              "architecture": "mel_band_roformer_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "4a0a5f5c83ebf053de7e39c65578cdd773ba4c667bc014391bb8b92ef6599be6",
+              "import_origins": {
+                "ops": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                "bs_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.16574442299315706,
+                0.17370856399065815,
+                0.17357428499963135
+              ],
+              "cuda_ms_samples": [
+                165.67037963867188,
+                173.6317596435547,
+                173.02069091796875
+              ],
+              "sec": 0.17357428499963135,
+              "cuda_ms": 173.02069091796875,
+              "peak_vram_mib": 1285.56103515625,
+              "output_shape": [
+                1,
+                2,
+                484864
+              ],
+              "output_sha256": "b9545d44fd78cd82db1fc5f20b62c7741de361ca11e01608a028049fc63dbf39",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_axial_norm_fused": 48,
+                "hip_d64_flash_multi": 24,
+                "hip_rmsnorm_d384": 96,
+                "hip_d64_flash_single64": 24,
+                "hip_mask_estimator_batched": 4,
+                "hip_mel_csr_mask": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "B1",
+              "version": "v2",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/mel_band_roformer_d384/B1/output.npy"
+            },
+            "B2": {
+              "root": "<worktree>/seplab-rdna2-direct-hip",
+              "architecture": "mel_band_roformer_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "4a0a5f5c83ebf053de7e39c65578cdd773ba4c667bc014391bb8b92ef6599be6",
+              "import_origins": {
+                "ops": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                "bs_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.16649389801023062,
+                0.17315789801068604,
+                0.17342216499673668
+              ],
+              "cuda_ms_samples": [
+                166.4368438720703,
+                173.10794067382812,
+                173.37588500976562
+              ],
+              "sec": 0.17315789801068604,
+              "cuda_ms": 173.10794067382812,
+              "peak_vram_mib": 1285.56103515625,
+              "output_shape": [
+                1,
+                2,
+                484864
+              ],
+              "output_sha256": "b9545d44fd78cd82db1fc5f20b62c7741de361ca11e01608a028049fc63dbf39",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_axial_norm_fused": 48,
+                "hip_d64_flash_multi": 24,
+                "hip_rmsnorm_d384": 96,
+                "hip_d64_flash_single64": 24,
+                "hip_mask_estimator_batched": 4,
+                "hip_mel_csr_mask": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "B2",
+              "version": "v2",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/mel_band_roformer_d384/B2/output.npy"
+            },
+            "A2": {
+              "root": "/tmp/seplab_v1_floor",
+              "architecture": "mel_band_roformer_d384",
+              "backend": "hip",
+              "seed": 20261129,
+              "input_seed": 20261130,
+              "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+              "model_state_sha256": "4a0a5f5c83ebf053de7e39c65578cdd773ba4c667bc014391bb8b92ef6599be6",
+              "import_origins": {
+                "ops": "/tmp/seplab_v1_floor/src/seplab_rdna2_ops.py",
+                "bs_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/bs_roformer.py",
+                "mel_band_roformer": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                "attend": "/tmp/seplab_v1_floor/src/msst-main/models/bs_roformer/attend.py"
+              },
+              "wall_sec_samples": [
+                0.22321241100144107,
+                0.23006313999940176,
+                0.2301336490054382
+              ],
+              "cuda_ms_samples": [
+                223.14610290527344,
+                230.00738525390625,
+                230.0813446044922
+              ],
+              "sec": 0.23006313999940176,
+              "cuda_ms": 230.00738525390625,
+              "peak_vram_mib": 1243.1142578125,
+              "output_shape": [
+                1,
+                2,
+                484864
+              ],
+              "output_sha256": "f92ede3f684251445082030707df08530cefa36012443e9b60b8df686e387f10",
+              "output_nonfinite": 0,
+              "warm_raw_nonfinite": 0,
+              "warm_raw_calls": 1,
+              "raw_nonfinite": 0,
+              "raw_forward_calls": 3,
+              "within_process_repeat_max_abs": 0.0,
+              "hip_stats": {
+                "hip_bandsplit_batched": 4,
+                "hip_rmsnorm_d384": 144,
+                "hip_d64_flash_multi": 24,
+                "hip_d64_flash_single64": 24,
+                "hip_mask_estimator_batched": 4
+              },
+              "torch_version": "2.11.0+rocm10.0.0",
+              "torch_num_threads": 16,
+              "label": "A2",
+              "version": "v1",
+              "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/mel_band_roformer_d384/A2/output.npy"
+            }
+          },
+          "fp16_sdpa_reference": {
+            "root": "<worktree>/seplab-rdna2-direct-hip",
+            "architecture": "mel_band_roformer_d384",
+            "backend": "fp16_sdpa",
+            "seed": 20261129,
+            "input_seed": 20261130,
+            "input_sha256": "d7341a14316a31e32543949a4021d5e78077f2329dd1d2e63d2049373953ef00",
+            "model_state_sha256": "4a0a5f5c83ebf053de7e39c65578cdd773ba4c667bc014391bb8b92ef6599be6",
+            "import_origins": {
+              "ops": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+              "bs_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+              "mel_band_roformer": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+              "attend": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py"
+            },
+            "wall_sec_samples": [
+              0.6660125799971865,
+              0.6661704500002088,
+              0.666857774995151
+            ],
+            "cuda_ms_samples": [
+              665.9464721679688,
+              666.1121215820312,
+              666.8087158203125
+            ],
+            "sec": 0.6661704500002088,
+            "cuda_ms": 666.1121215820312,
+            "peak_vram_mib": 1496.1953125,
+            "output_shape": [
+              1,
+              2,
+              484864
+            ],
+            "output_sha256": "0727305aecdc4c4db33e446b69bfdc9d52cbc3b9f6e14869898218828705cfc3",
+            "output_nonfinite": 0,
+            "warm_raw_nonfinite": 0,
+            "warm_raw_calls": 1,
+            "raw_nonfinite": 0,
+            "raw_forward_calls": 3,
+            "within_process_repeat_max_abs": 0.0,
+            "hip_stats": {},
+            "torch_version": "2.11.0+rocm10.0.0",
+            "torch_num_threads": 16,
+            "label": "reference_fp16_sdpa",
+            "version": "v2",
+            "output_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906233730383272/chunks/mel_band_roformer_d384/reference_fp16_sdpa/output.npy"
+          },
+          "v1_abba_sec": [
+            0.23025081800005864,
+            0.23006313999940176
+          ],
+          "v2_abba_sec": [
+            0.17357428499963135,
+            0.17315789801068604
+          ],
+          "v1_mean_sec": 0.2301569789997302,
+          "v2_mean_sec": 0.1733660915051587,
+          "speedup_v2_over_v1": 1.3275778267913574,
+          "v1_peak_vram_mib": 1243.1142578125,
+          "v2_peak_vram_mib": 1285.56103515625,
+          "v1_vs_v2_pairs": [
+            {
+              "snr_db": 58.87965691457883,
+              "max_abs_diff": 0.00010544061660766602,
+              "bitwise_identical": false
+            },
+            {
+              "snr_db": 58.87965691457883,
+              "max_abs_diff": 0.00010544061660766602,
+              "bitwise_identical": false
+            }
+          ],
+          "fp16_sdpa_vs_v2_pairs": [
+            {
+              "snr_db": 57.00974407917261,
+              "max_abs_diff": 0.000135764479637146,
+              "bitwise_identical": false
+            },
+            {
+              "snr_db": 57.00974407917261,
+              "max_abs_diff": 0.000135764479637146,
+              "bitwise_identical": false
+            }
+          ],
+          "repeat_v1": {
+            "snr_db": 324.92057480372114,
+            "max_abs_diff": 0.0,
+            "bitwise_identical": true,
+            "sha256_identical": true
+          },
+          "repeat_v2": {
+            "snr_db": 324.92057040277257,
+            "max_abs_diff": 0.0,
+            "bitwise_identical": true,
+            "sha256_identical": true
+          },
+          "quality_gates": {
+            "identical_seeded_inputs": true,
+            "identical_seeded_weights": true,
+            "raw_nonfinite_zero": true,
+            "raw_hooks_fired": true,
+            "within_process_deterministic": true,
+            "v1_process_repeat_deterministic": true,
+            "v2_process_repeat_deterministic": true,
+            "v2_snr_vs_v1_ge_57db": true,
+            "v2_snr_vs_fp16_sdpa_ge_57db": true
+          },
+          "quality_pass": true,
+          "performance_goals": {
+            "v2_faster_than_v1": true,
+            "v2_at_least_2pct_faster": true,
+            "v2_latency_target_sec": 0.215,
+            "v2_latency_target_met": true,
+            "v2_peak_vram_lower_than_v1": false
+          }
+        }
+      },
+      "complete": true,
+      "quality_pass": true
+    },
+    "midside": {
+      "complete": true,
+      "legs": {
+        "A1": {
+          "label": "A1",
+          "version": "v1",
+          "sec": 13.277638126994134,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/midside/A1/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "spectral_midside_cpu",
+            "sysfs_gate": {
+              "reason": "no_discrete_amd_gpu_sysfs"
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": null
+        },
+        "B1": {
+          "label": "B1",
+          "version": "v2",
+          "sec": 10.766804291008157,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/midside/B1/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "spectral_midside_cpu",
+            "sysfs_gate": {
+              "card": "card1",
+              "used_mib": 16.39,
+              "used_pct": 0.1,
+              "runtime_status": "suspended",
+              "runtime_status_after": "suspended",
+              "runtime_usage": 0,
+              "gpu_busy_read_error": "OSError(16, 'Device or resource busy')",
+              "gpu_busy_source": "confirmed_runtime_suspended",
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": null
+        },
+        "B2": {
+          "label": "B2",
+          "version": "v2",
+          "sec": 10.522040952011594,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/midside/B2/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "spectral_midside_cpu",
+            "sysfs_gate": {
+              "card": "card1",
+              "used_mib": 16.39,
+              "used_pct": 0.1,
+              "runtime_status": "suspended",
+              "runtime_status_after": "suspended",
+              "runtime_usage": 0,
+              "gpu_busy_read_error": "OSError(16, 'Device or resource busy')",
+              "gpu_busy_source": "confirmed_runtime_suspended",
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": null
+        },
+        "A2": {
+          "label": "A2",
+          "version": "v1",
+          "sec": 13.219244025996886,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/midside/A2/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "spectral_midside_cpu",
+            "sysfs_gate": {
+              "reason": "no_discrete_amd_gpu_sysfs"
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": null
+        }
+      },
+      "warmups": {
+        "v1": {
+          "label": "warm_v1",
+          "version": "v1",
+          "sec": 13.164452497992897,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/midside/warm_v1/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "spectral_midside_cpu",
+            "sysfs_gate": {
+              "reason": "no_discrete_amd_gpu_sysfs"
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": null
+        },
+        "v2": {
+          "label": "warm_v2",
+          "version": "v2",
+          "sec": 10.686513414999354,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/midside/warm_v2/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "spectral_midside_cpu",
+            "sysfs_gate": {
+              "card": "card1",
+              "used_mib": 16.39,
+              "used_pct": 0.1,
+              "runtime_status": "suspended",
+              "runtime_status_after": "suspended",
+              "runtime_usage": 0,
+              "gpu_busy_read_error": "OSError(16, 'Device or resource busy')",
+              "gpu_busy_source": "confirmed_runtime_suspended",
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": null
+        }
+      },
+      "v1_abba_sec": [
+        13.277638126994134,
+        13.219244025996886
+      ],
+      "v2_abba_sec": [
+        10.766804291008157,
+        10.522040952011594
+      ],
+      "v1_mean_sec": 13.24844107649551,
+      "v2_mean_sec": 10.644422621509875,
+      "speedup_v2_over_v1": 1.2446368908468108,
+      "strict_core_parity_by_field": {
+        "duration_sec": true,
+        "sample_rate": true,
+        "loudness": true,
+        "stereo_overall": true,
+        "tempo": true,
+        "harmony": true,
+        "low_end_forensics": true,
+        "spectral_6band_pct": true,
+        "structural_boundary_candidates_sec": true
+      },
+      "dsp_core_metrics_parity_midside": true,
+      "performance_goals": {
+        "v2_faster_than_v1": true,
+        "v2_at_least_2pct_faster": true,
+        "v2_latency_target_sec": 12.5,
+        "v2_latency_target_met": true
+      },
+      "quality_gates": {
+        "dsp_core_metrics_parity": true,
+        "strict_all_core_fields_equal": true,
+        "all_expected_artifacts_present": true
+      },
+      "quality_pass": true
+    },
+    "hip": {
+      "complete": true,
+      "legs": {
+        "A1": {
+          "label": "A1",
+          "version": "v1",
+          "sec": 42.31268369000463,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/A1/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "seplab_hip_solovoice",
+            "model_checkpoint": "BS-PF-SV_V2.ckpt",
+            "inference_elapsed_sec": 27.812,
+            "peak_vram_mib": 1513.4,
+            "vocal_to_residual_inst_db": -2.13,
+            "residual_note": "mix_minus_lead_vocal_estimate",
+            "tier": "flagship_80cu",
+            "total_stage_wall_sec": 28.484,
+            "sysfs_gate": {
+              "used_mib": 213.13,
+              "used_pct": 1.3,
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": 1513.4,
+          "vocal_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/A1/_work/vocal_hip.wav",
+          "inst_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/A1/_work/inst_hip.wav",
+          "vocal_sha256": "07ddbb237d78d90b6ff36b75547c70fd9a65cfeae7db9ec1979e87bca435c8ea",
+          "inst_sha256": "83e2a35a8b957ef7bd98fa725c0e1e84c61af5a55ea58d01f53279d512acde82",
+          "output_nonfinite": 0,
+          "harmony_inst_only_present": true
+        },
+        "B1": {
+          "label": "B1",
+          "version": "v2",
+          "sec": 29.66433068999322,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/B1/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "seplab_hip_solovoice",
+            "model_checkpoint": "BS-PF-SV_V2.ckpt",
+            "inference_elapsed_sec": 24.566,
+            "phase_elapsed_sec": {
+              "imports_and_path_setup": 1.153822,
+              "model_config_load_and_to_device": 2.090288,
+              "install_patch": 0.006966,
+              "input_prepare_and_existing_sync": 0.055194,
+              "demix_cold": 21.245679,
+              "raw_check_and_peak": 0.000854,
+              "cleanup_and_empty_cache": 0.002326,
+              "residual_subtraction": 0.010706
+            },
+            "phase_timing_note": "Wall-clock phases; no added GPU sync. Model transfer may finish in input_prepare_and_existing_sync. demix_cold includes first-use caches.",
+            "peak_vram_mib": 1530.2,
+            "raw_nonfinite": 0,
+            "raw_forward_calls": 50,
+            "vocal_to_residual_inst_db": -2.13,
+            "residual_note": "mix_minus_lead_vocal_estimate",
+            "tier": "flagship_80cu",
+            "patch_info": {
+              "tier_info": {
+                "name": "AMD Radeon RX 6900 XT",
+                "gcn_arch": "gfx1030",
+                "supported_rdna2": true,
+                "raw_mp_count": 40,
+                "physical_cus": 80,
+                "vram_mib": 16368,
+                "tier": "flagship_80cu",
+                "effective_tier": "flagship_80cu"
+              },
+              "patched_rmsnorm": 58,
+              "patched_rmsnorm_d256": 58,
+              "patched_attention": 24,
+              "patched_bandsplit": 1,
+              "patched_mask_estimator": 1,
+              "patched_ffn": 24,
+              "patched_transformer": 24,
+              "patched_mel_csr": 0,
+              "patched_axial_pack": 1,
+              "tunableop_enabled": true
+            },
+            "dispatch_counts": {
+              "hip_bandsplit_batched": 50,
+              "hip_axial_single_pack_view": 1200,
+              "hip_axial_norm_fused": 1200,
+              "hip_pope_flash_multi": 600,
+              "hip_rmsnorm_d256": 1250,
+              "hip_ffn_bias_gelu": 1200,
+              "hip_pope_flash_single64": 600,
+              "hip_mask_estimator_batched": 50
+            },
+            "provenance": {
+              "requested_root": "<worktree>/seplab-rdna2-direct-hip",
+              "pid": 1064972,
+              "python_executable": "<worktree>/seplab-rdna2-direct-hip/.venv/bin/python",
+              "python_prefix": "<worktree>/seplab-rdna2-direct-hip/.venv",
+              "imported_sources": {
+                "PoPE_pytorch": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/__init__.py",
+                  "sha256": "c5a3dba3a183ec7ed8d40952a00a436997a64d4dd0fff276a863fae9c31a0bf4"
+                },
+                "PoPE_pytorch.attention": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/attention.py",
+                  "sha256": "176a69d4ee24ac8b06f625f5a7b7b1b7640f31ae9e8a2baba01ef8c5c11afa62"
+                },
+                "PoPE_pytorch.pope": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+                  "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+                },
+                "PoPE_pytorch.pope_nd": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope_nd.py",
+                  "sha256": "4474b5a3dabfb3a15b1c85d482c5666a91a62fc40300d50d5b46a19ef237258d"
+                },
+                "PoPE_pytorch.triton_pope": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/triton_pope.py",
+                  "sha256": "bd2dcefede77332226da29ba0f5e365102fee7255d464081d01907b4716f74ad"
+                },
+                "PoPE_pytorch.triton_pope_flash_attn": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/triton_pope_flash_attn.py",
+                  "sha256": "666a3f1b361000429fe1e3511b6f53a4400c3e3706bbc33b247da3ea965f7824"
+                },
+                "mcv_fast_pipeline": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/mcv_fast_pipeline.py",
+                  "sha256": "96e2f0fd2cfaf0d05c1138ee0d984e6df683cb93cfa4f1e5a52101dfc5e2a0f5"
+                },
+                "models.bs_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/__init__.py",
+                  "sha256": "fc236d3158ba954e77ec7f7d4cae8eec924bebc3150db4885ab946d693f1e862"
+                },
+                "models.bs_roformer.attend": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+                  "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+                },
+                "models.bs_roformer.bs_conformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_conformer.py",
+                  "sha256": "847c9504ffb075547e83cee634ba140ff08abe20ca2a8aafca766eaf776e606e"
+                },
+                "models.bs_roformer.bs_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                  "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+                },
+                "models.bs_roformer.mel_band_conformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_conformer.py",
+                  "sha256": "88357a9f83331183fb09cd817ea53610598d6c1a60995e526d33d1389ab72439"
+                },
+                "models.bs_roformer.mel_band_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                  "sha256": "a28fce62020faad6461176660e012cf5799ae8a26c76fe4b2bc636f5b44b9fc5"
+                },
+                "seplab_rdna2_ops": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                  "sha256": "0d35d4b7659514a5c98005981434400883b21cbf63e97eb873de3dc037d6630f"
+                },
+                "seplab_v2_axial": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_axial.py",
+                  "sha256": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618"
+                },
+                "seplab_v2_bindings": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_bindings.py",
+                  "sha256": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999"
+                },
+                "seplab_v2_masks": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_masks.py",
+                  "sha256": "5d07b7fc94e3d719461542e46b89e5ad9ff392e0e202bb2aa375f6158344a907"
+                },
+                "seplab_v2_transformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_transformer.py",
+                  "sha256": "585d9bd57cf913f45e8d0298d52acccd1c01f3454b1d91e01861e91ad7e791c2"
+                },
+                "utils.model_utils": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+                  "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+                },
+                "utils.settings": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+                  "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+                }
+              },
+              "loaded_libraries": {
+                "pure_hip": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/hip/librdna2_seplab.so",
+                  "sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39"
+                },
+                "cpp_binding": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/hip/seplab_hip_cpp.cpython-312-x86_64-linux-gnu.so",
+                  "sha256": "dc35707521108a920760addaf14395f3a8ea31afc8bf00722ed622987cf56c13"
+                }
+              },
+              "config": {
+                "path": "~/DevSpace/sep-lab/models/solovoice/BS-PF-SV_V2.yaml",
+                "sha256": "17774912085a0e7f5f5ace2e7538f0bb66573c18b852688a2fbd61f4a69f0f57"
+              },
+              "checkpoint_path": "~/DevSpace/sep-lab/models/solovoice/BS-PF-SV_V2.ckpt",
+              "sys_path_head": [
+                "<worktree>/seplab-rdna2-direct-hip/src/msst-main",
+                "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch",
+                "<worktree>/seplab-rdna2-direct-hip/src",
+                "",
+                "~/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python312.zip",
+                "~/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12"
+              ],
+              "execution_flags_before_install": {
+                "SEPLAB_HIP_ROOT": "<worktree>/seplab-rdna2-direct-hip"
+              },
+              "execution_flags_after_install": {
+                "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+                "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+                "SEPLAB_HIP_ROOT": "<worktree>/seplab-rdna2-direct-hip"
+              },
+              "configured_switches": {
+                "SEPLAB_FORCE_CTYPES": "0",
+                "SEP_RDNA2_TIER": "auto",
+                "SEPLAB_QKVG": "0",
+                "SEPLAB_QKVG_ALIGN": "64",
+                "SEPLAB_FFN_MODE": "fused",
+                "SEPLAB_GELU_ROUND_BIAS": "0",
+                "SEPLAB_FFN_ADDMM": "0",
+                "SEPLAB_ATTN_ADDMM": "1",
+                "SEPLAB_AXIAL_PACK": "1",
+                "SEPLAB_AXIAL_NORM": "1",
+                "SEPLAB_ME_STEM_CHUNK": "1",
+                "SEPLAB_MEL_CSR": "1",
+                "SEPLAB_TUNABLE": "1"
+              }
+            },
+            "inference_config": {
+              "model_dim": 256,
+              "model_depth": 12,
+              "use_pope": true,
+              "batch_size": 1,
+              "chunk_size": 588800,
+              "num_overlap": 2,
+              "sample_rate": 44100,
+              "model_sample_rate": 44100,
+              "channels": 2,
+              "samples": 13868154,
+              "use_amp": true,
+              "warmup_calls": 0,
+              "caller_inference_mode": false,
+              "effective_inference_mode": true,
+              "torch_num_threads": 16,
+              "torch_num_interop_threads": 16
+            },
+            "total_stage_wall_sec": 26.73,
+            "sysfs_gate": {
+              "card": "card1",
+              "used_mib": 213.13,
+              "used_pct": 1.3,
+              "runtime_status": "active",
+              "gpu_busy_source": "gpu_busy_percent",
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": true,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 50,
+          "peak_vram_mib": 1530.2,
+          "vocal_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/B1/_work/vocal_hip.wav",
+          "inst_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/B1/_work/inst_hip.wav",
+          "vocal_sha256": "5270abee622e0b4b53f3e7a1bf40215b0eefa3814d4e42faec6f8503a2307745",
+          "inst_sha256": "d5f21b597b081b968a5680d7e88eb2207a2031ea0b1f65c3a87db71ea504af2f",
+          "output_nonfinite": 0,
+          "harmony_inst_only_present": true
+        },
+        "B2": {
+          "label": "B2",
+          "version": "v2",
+          "sec": 29.615081270996598,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/B2/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "seplab_hip_solovoice",
+            "model_checkpoint": "BS-PF-SV_V2.ckpt",
+            "inference_elapsed_sec": 24.524,
+            "phase_elapsed_sec": {
+              "imports_and_path_setup": 1.163398,
+              "model_config_load_and_to_device": 2.008451,
+              "install_patch": 0.006869,
+              "input_prepare_and_existing_sync": 0.046137,
+              "demix_cold": 21.286158,
+              "raw_check_and_peak": 0.000308,
+              "cleanup_and_empty_cache": 0.002155,
+              "residual_subtraction": 0.010762
+            },
+            "phase_timing_note": "Wall-clock phases; no added GPU sync. Model transfer may finish in input_prepare_and_existing_sync. demix_cold includes first-use caches.",
+            "peak_vram_mib": 1530.2,
+            "raw_nonfinite": 0,
+            "raw_forward_calls": 50,
+            "vocal_to_residual_inst_db": -2.13,
+            "residual_note": "mix_minus_lead_vocal_estimate",
+            "tier": "flagship_80cu",
+            "patch_info": {
+              "tier_info": {
+                "name": "AMD Radeon RX 6900 XT",
+                "gcn_arch": "gfx1030",
+                "supported_rdna2": true,
+                "raw_mp_count": 40,
+                "physical_cus": 80,
+                "vram_mib": 16368,
+                "tier": "flagship_80cu",
+                "effective_tier": "flagship_80cu"
+              },
+              "patched_rmsnorm": 58,
+              "patched_rmsnorm_d256": 58,
+              "patched_attention": 24,
+              "patched_bandsplit": 1,
+              "patched_mask_estimator": 1,
+              "patched_ffn": 24,
+              "patched_transformer": 24,
+              "patched_mel_csr": 0,
+              "patched_axial_pack": 1,
+              "tunableop_enabled": true
+            },
+            "dispatch_counts": {
+              "hip_bandsplit_batched": 50,
+              "hip_axial_single_pack_view": 1200,
+              "hip_axial_norm_fused": 1200,
+              "hip_pope_flash_multi": 600,
+              "hip_rmsnorm_d256": 1250,
+              "hip_ffn_bias_gelu": 1200,
+              "hip_pope_flash_single64": 600,
+              "hip_mask_estimator_batched": 50
+            },
+            "provenance": {
+              "requested_root": "<worktree>/seplab-rdna2-direct-hip",
+              "pid": 1065927,
+              "python_executable": "<worktree>/seplab-rdna2-direct-hip/.venv/bin/python",
+              "python_prefix": "<worktree>/seplab-rdna2-direct-hip/.venv",
+              "imported_sources": {
+                "PoPE_pytorch": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/__init__.py",
+                  "sha256": "c5a3dba3a183ec7ed8d40952a00a436997a64d4dd0fff276a863fae9c31a0bf4"
+                },
+                "PoPE_pytorch.attention": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/attention.py",
+                  "sha256": "176a69d4ee24ac8b06f625f5a7b7b1b7640f31ae9e8a2baba01ef8c5c11afa62"
+                },
+                "PoPE_pytorch.pope": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+                  "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+                },
+                "PoPE_pytorch.pope_nd": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope_nd.py",
+                  "sha256": "4474b5a3dabfb3a15b1c85d482c5666a91a62fc40300d50d5b46a19ef237258d"
+                },
+                "PoPE_pytorch.triton_pope": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/triton_pope.py",
+                  "sha256": "bd2dcefede77332226da29ba0f5e365102fee7255d464081d01907b4716f74ad"
+                },
+                "PoPE_pytorch.triton_pope_flash_attn": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/triton_pope_flash_attn.py",
+                  "sha256": "666a3f1b361000429fe1e3511b6f53a4400c3e3706bbc33b247da3ea965f7824"
+                },
+                "mcv_fast_pipeline": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/mcv_fast_pipeline.py",
+                  "sha256": "96e2f0fd2cfaf0d05c1138ee0d984e6df683cb93cfa4f1e5a52101dfc5e2a0f5"
+                },
+                "models.bs_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/__init__.py",
+                  "sha256": "fc236d3158ba954e77ec7f7d4cae8eec924bebc3150db4885ab946d693f1e862"
+                },
+                "models.bs_roformer.attend": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+                  "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+                },
+                "models.bs_roformer.bs_conformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_conformer.py",
+                  "sha256": "847c9504ffb075547e83cee634ba140ff08abe20ca2a8aafca766eaf776e606e"
+                },
+                "models.bs_roformer.bs_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                  "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+                },
+                "models.bs_roformer.mel_band_conformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_conformer.py",
+                  "sha256": "88357a9f83331183fb09cd817ea53610598d6c1a60995e526d33d1389ab72439"
+                },
+                "models.bs_roformer.mel_band_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                  "sha256": "a28fce62020faad6461176660e012cf5799ae8a26c76fe4b2bc636f5b44b9fc5"
+                },
+                "seplab_rdna2_ops": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                  "sha256": "0d35d4b7659514a5c98005981434400883b21cbf63e97eb873de3dc037d6630f"
+                },
+                "seplab_v2_axial": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_axial.py",
+                  "sha256": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618"
+                },
+                "seplab_v2_bindings": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_bindings.py",
+                  "sha256": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999"
+                },
+                "seplab_v2_masks": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_masks.py",
+                  "sha256": "5d07b7fc94e3d719461542e46b89e5ad9ff392e0e202bb2aa375f6158344a907"
+                },
+                "seplab_v2_transformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_transformer.py",
+                  "sha256": "585d9bd57cf913f45e8d0298d52acccd1c01f3454b1d91e01861e91ad7e791c2"
+                },
+                "utils.model_utils": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+                  "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+                },
+                "utils.settings": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+                  "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+                }
+              },
+              "loaded_libraries": {
+                "pure_hip": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/hip/librdna2_seplab.so",
+                  "sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39"
+                },
+                "cpp_binding": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/hip/seplab_hip_cpp.cpython-312-x86_64-linux-gnu.so",
+                  "sha256": "dc35707521108a920760addaf14395f3a8ea31afc8bf00722ed622987cf56c13"
+                }
+              },
+              "config": {
+                "path": "~/DevSpace/sep-lab/models/solovoice/BS-PF-SV_V2.yaml",
+                "sha256": "17774912085a0e7f5f5ace2e7538f0bb66573c18b852688a2fbd61f4a69f0f57"
+              },
+              "checkpoint_path": "~/DevSpace/sep-lab/models/solovoice/BS-PF-SV_V2.ckpt",
+              "sys_path_head": [
+                "<worktree>/seplab-rdna2-direct-hip/src/msst-main",
+                "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch",
+                "<worktree>/seplab-rdna2-direct-hip/src",
+                "",
+                "~/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python312.zip",
+                "~/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12"
+              ],
+              "execution_flags_before_install": {
+                "SEPLAB_HIP_ROOT": "<worktree>/seplab-rdna2-direct-hip"
+              },
+              "execution_flags_after_install": {
+                "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+                "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+                "SEPLAB_HIP_ROOT": "<worktree>/seplab-rdna2-direct-hip"
+              },
+              "configured_switches": {
+                "SEPLAB_FORCE_CTYPES": "0",
+                "SEP_RDNA2_TIER": "auto",
+                "SEPLAB_QKVG": "0",
+                "SEPLAB_QKVG_ALIGN": "64",
+                "SEPLAB_FFN_MODE": "fused",
+                "SEPLAB_GELU_ROUND_BIAS": "0",
+                "SEPLAB_FFN_ADDMM": "0",
+                "SEPLAB_ATTN_ADDMM": "1",
+                "SEPLAB_AXIAL_PACK": "1",
+                "SEPLAB_AXIAL_NORM": "1",
+                "SEPLAB_ME_STEM_CHUNK": "1",
+                "SEPLAB_MEL_CSR": "1",
+                "SEPLAB_TUNABLE": "1"
+              }
+            },
+            "inference_config": {
+              "model_dim": 256,
+              "model_depth": 12,
+              "use_pope": true,
+              "batch_size": 1,
+              "chunk_size": 588800,
+              "num_overlap": 2,
+              "sample_rate": 44100,
+              "model_sample_rate": 44100,
+              "channels": 2,
+              "samples": 13868154,
+              "use_amp": true,
+              "warmup_calls": 0,
+              "caller_inference_mode": false,
+              "effective_inference_mode": true,
+              "torch_num_threads": 16,
+              "torch_num_interop_threads": 16
+            },
+            "total_stage_wall_sec": 26.638,
+            "sysfs_gate": {
+              "card": "card1",
+              "used_mib": 213.13,
+              "used_pct": 1.3,
+              "runtime_status": "active",
+              "gpu_busy_source": "gpu_busy_percent",
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": true,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 50,
+          "peak_vram_mib": 1530.2,
+          "vocal_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/B2/_work/vocal_hip.wav",
+          "inst_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/B2/_work/inst_hip.wav",
+          "vocal_sha256": "5270abee622e0b4b53f3e7a1bf40215b0eefa3814d4e42faec6f8503a2307745",
+          "inst_sha256": "d5f21b597b081b968a5680d7e88eb2207a2031ea0b1f65c3a87db71ea504af2f",
+          "output_nonfinite": 0,
+          "harmony_inst_only_present": true
+        },
+        "A2": {
+          "label": "A2",
+          "version": "v1",
+          "sec": 41.396197262991336,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/A2/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "seplab_hip_solovoice",
+            "model_checkpoint": "BS-PF-SV_V2.ckpt",
+            "inference_elapsed_sec": 27.6,
+            "peak_vram_mib": 1513.4,
+            "vocal_to_residual_inst_db": -2.13,
+            "residual_note": "mix_minus_lead_vocal_estimate",
+            "tier": "flagship_80cu",
+            "total_stage_wall_sec": 27.905,
+            "sysfs_gate": {
+              "used_mib": 213.13,
+              "used_pct": 1.3,
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": 1513.4,
+          "vocal_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/A2/_work/vocal_hip.wav",
+          "inst_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/A2/_work/inst_hip.wav",
+          "vocal_sha256": "07ddbb237d78d90b6ff36b75547c70fd9a65cfeae7db9ec1979e87bca435c8ea",
+          "inst_sha256": "83e2a35a8b957ef7bd98fa725c0e1e84c61af5a55ea58d01f53279d512acde82",
+          "output_nonfinite": 0,
+          "harmony_inst_only_present": true
+        }
+      },
+      "warmups": {
+        "v1": {
+          "label": "warm_v1",
+          "version": "v1",
+          "sec": 41.42899793598917,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/warm_v1/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "seplab_hip_solovoice",
+            "model_checkpoint": "BS-PF-SV_V2.ckpt",
+            "inference_elapsed_sec": 27.599,
+            "peak_vram_mib": 1513.4,
+            "vocal_to_residual_inst_db": -2.13,
+            "residual_note": "mix_minus_lead_vocal_estimate",
+            "tier": "flagship_80cu",
+            "total_stage_wall_sec": 27.897,
+            "sysfs_gate": {
+              "used_mib": 213.13,
+              "used_pct": 1.3,
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": false,
+          "raw_nonfinite": null,
+          "raw_forward_calls": null,
+          "peak_vram_mib": 1513.4,
+          "vocal_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/warm_v1/_work/vocal_hip.wav",
+          "inst_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/warm_v1/_work/inst_hip.wav",
+          "vocal_sha256": "07ddbb237d78d90b6ff36b75547c70fd9a65cfeae7db9ec1979e87bca435c8ea",
+          "inst_sha256": "83e2a35a8b957ef7bd98fa725c0e1e84c61af5a55ea58d01f53279d512acde82",
+          "output_nonfinite": 0,
+          "harmony_inst_only_present": true
+        },
+        "v2": {
+          "label": "warm_v2",
+          "version": "v2",
+          "sec": 31.064559808990452,
+          "metrics_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/warm_v2/dsp_metrics.json",
+          "artifact_counts": {
+            "figures": 3,
+            "listening_mp3": 12,
+            "vocal_mp3": 7,
+            "all_nonempty": true,
+            "counts_match": true
+          },
+          "vocal_forensics": {
+            "backend": "seplab_hip_solovoice",
+            "model_checkpoint": "BS-PF-SV_V2.ckpt",
+            "inference_elapsed_sec": 25.998,
+            "phase_elapsed_sec": {
+              "imports_and_path_setup": 1.150738,
+              "model_config_load_and_to_device": 3.013909,
+              "install_patch": 0.01055,
+              "input_prepare_and_existing_sync": 0.065772,
+              "demix_cold": 21.744206,
+              "raw_check_and_peak": 0.00032,
+              "cleanup_and_empty_cache": 0.002286,
+              "residual_subtraction": 0.010524
+            },
+            "phase_timing_note": "Wall-clock phases; no added GPU sync. Model transfer may finish in input_prepare_and_existing_sync. demix_cold includes first-use caches.",
+            "peak_vram_mib": 1530.2,
+            "raw_nonfinite": 0,
+            "raw_forward_calls": 50,
+            "vocal_to_residual_inst_db": -2.13,
+            "residual_note": "mix_minus_lead_vocal_estimate",
+            "tier": "flagship_80cu",
+            "patch_info": {
+              "tier_info": {
+                "name": "AMD Radeon RX 6900 XT",
+                "gcn_arch": "gfx1030",
+                "supported_rdna2": true,
+                "raw_mp_count": 40,
+                "physical_cus": 80,
+                "vram_mib": 16368,
+                "tier": "flagship_80cu",
+                "effective_tier": "flagship_80cu"
+              },
+              "patched_rmsnorm": 58,
+              "patched_rmsnorm_d256": 58,
+              "patched_attention": 24,
+              "patched_bandsplit": 1,
+              "patched_mask_estimator": 1,
+              "patched_ffn": 24,
+              "patched_transformer": 24,
+              "patched_mel_csr": 0,
+              "patched_axial_pack": 1,
+              "tunableop_enabled": true
+            },
+            "dispatch_counts": {
+              "hip_bandsplit_batched": 50,
+              "hip_axial_single_pack_view": 1200,
+              "hip_axial_norm_fused": 1200,
+              "hip_pope_flash_multi": 600,
+              "hip_rmsnorm_d256": 1250,
+              "hip_ffn_bias_gelu": 1200,
+              "hip_pope_flash_single64": 600,
+              "hip_mask_estimator_batched": 50
+            },
+            "provenance": {
+              "requested_root": "<worktree>/seplab-rdna2-direct-hip",
+              "pid": 1061419,
+              "python_executable": "<worktree>/seplab-rdna2-direct-hip/.venv/bin/python",
+              "python_prefix": "<worktree>/seplab-rdna2-direct-hip/.venv",
+              "imported_sources": {
+                "PoPE_pytorch": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/__init__.py",
+                  "sha256": "c5a3dba3a183ec7ed8d40952a00a436997a64d4dd0fff276a863fae9c31a0bf4"
+                },
+                "PoPE_pytorch.attention": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/attention.py",
+                  "sha256": "176a69d4ee24ac8b06f625f5a7b7b1b7640f31ae9e8a2baba01ef8c5c11afa62"
+                },
+                "PoPE_pytorch.pope": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope.py",
+                  "sha256": "d54e61d719cec8cf98e89b72d4512d24857c79d587fb07612b49c659e42025fb"
+                },
+                "PoPE_pytorch.pope_nd": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/pope_nd.py",
+                  "sha256": "4474b5a3dabfb3a15b1c85d482c5666a91a62fc40300d50d5b46a19ef237258d"
+                },
+                "PoPE_pytorch.triton_pope": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/triton_pope.py",
+                  "sha256": "bd2dcefede77332226da29ba0f5e365102fee7255d464081d01907b4716f74ad"
+                },
+                "PoPE_pytorch.triton_pope_flash_attn": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch/PoPE_pytorch/triton_pope_flash_attn.py",
+                  "sha256": "666a3f1b361000429fe1e3511b6f53a4400c3e3706bbc33b247da3ea965f7824"
+                },
+                "mcv_fast_pipeline": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/mcv_fast_pipeline.py",
+                  "sha256": "96e2f0fd2cfaf0d05c1138ee0d984e6df683cb93cfa4f1e5a52101dfc5e2a0f5"
+                },
+                "models.bs_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/__init__.py",
+                  "sha256": "fc236d3158ba954e77ec7f7d4cae8eec924bebc3150db4885ab946d693f1e862"
+                },
+                "models.bs_roformer.attend": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/attend.py",
+                  "sha256": "c7abbc40a3fd20ff7f6001fa9f8ee9ad5df6452272712a5e719b8f8468bf2223"
+                },
+                "models.bs_roformer.bs_conformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_conformer.py",
+                  "sha256": "847c9504ffb075547e83cee634ba140ff08abe20ca2a8aafca766eaf776e606e"
+                },
+                "models.bs_roformer.bs_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/bs_roformer.py",
+                  "sha256": "a6f670325cdb8a7a212914f62602119b23eb888df9bcfe4a85f9be74728b3ef4"
+                },
+                "models.bs_roformer.mel_band_conformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_conformer.py",
+                  "sha256": "88357a9f83331183fb09cd817ea53610598d6c1a60995e526d33d1389ab72439"
+                },
+                "models.bs_roformer.mel_band_roformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/models/bs_roformer/mel_band_roformer.py",
+                  "sha256": "a28fce62020faad6461176660e012cf5799ae8a26c76fe4b2bc636f5b44b9fc5"
+                },
+                "seplab_rdna2_ops": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_rdna2_ops.py",
+                  "sha256": "0d35d4b7659514a5c98005981434400883b21cbf63e97eb873de3dc037d6630f"
+                },
+                "seplab_v2_axial": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_axial.py",
+                  "sha256": "6a6230653d8b6eb0adf00929f91321c9f08efd3f9df23e63c067b33a18742618"
+                },
+                "seplab_v2_bindings": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_bindings.py",
+                  "sha256": "2641d0ba852866199dd4067d4edb8d9e0ba1409cd811ac52359deabeb02cb999"
+                },
+                "seplab_v2_masks": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_masks.py",
+                  "sha256": "5d07b7fc94e3d719461542e46b89e5ad9ff392e0e202bb2aa375f6158344a907"
+                },
+                "seplab_v2_transformer": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/seplab_v2_transformer.py",
+                  "sha256": "585d9bd57cf913f45e8d0298d52acccd1c01f3454b1d91e01861e91ad7e791c2"
+                },
+                "utils.model_utils": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/model_utils.py",
+                  "sha256": "ad52d164ae3c2b314e6907f9a12ff638b809693ffa96321ed654da314bf0f020"
+                },
+                "utils.settings": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/src/msst-main/utils/settings.py",
+                  "sha256": "0710a8bf9ba49d3454d569ceff6599531adbd24806febf2474347f4fe0322e7f"
+                }
+              },
+              "loaded_libraries": {
+                "pure_hip": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/hip/librdna2_seplab.so",
+                  "sha256": "fd6070c92bc608c126facedb90ecedfa24038d7c539c213814b70ce6faf96b39"
+                },
+                "cpp_binding": {
+                  "path": "<worktree>/seplab-rdna2-direct-hip/hip/seplab_hip_cpp.cpython-312-x86_64-linux-gnu.so",
+                  "sha256": "dc35707521108a920760addaf14395f3a8ea31afc8bf00722ed622987cf56c13"
+                }
+              },
+              "config": {
+                "path": "~/DevSpace/sep-lab/models/solovoice/BS-PF-SV_V2.yaml",
+                "sha256": "17774912085a0e7f5f5ace2e7538f0bb66573c18b852688a2fbd61f4a69f0f57"
+              },
+              "checkpoint_path": "~/DevSpace/sep-lab/models/solovoice/BS-PF-SV_V2.ckpt",
+              "sys_path_head": [
+                "<worktree>/seplab-rdna2-direct-hip/src/msst-main",
+                "<worktree>/seplab-rdna2-direct-hip/src/PoPE-pytorch",
+                "<worktree>/seplab-rdna2-direct-hip/src",
+                "",
+                "~/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python312.zip",
+                "~/.local/share/uv/python/cpython-3.12.14-linux-x86_64-gnu/lib/python3.12"
+              ],
+              "execution_flags_before_install": {
+                "SEPLAB_HIP_ROOT": "<worktree>/seplab-rdna2-direct-hip"
+              },
+              "execution_flags_after_install": {
+                "PYTORCH_TUNABLEOP_HIPBLASLT_ENABLED": "0",
+                "PYTORCH_TUNABLEOP_ROCBLAS_ENABLED": "1",
+                "SEPLAB_HIP_ROOT": "<worktree>/seplab-rdna2-direct-hip"
+              },
+              "configured_switches": {
+                "SEPLAB_FORCE_CTYPES": "0",
+                "SEP_RDNA2_TIER": "auto",
+                "SEPLAB_QKVG": "0",
+                "SEPLAB_QKVG_ALIGN": "64",
+                "SEPLAB_FFN_MODE": "fused",
+                "SEPLAB_GELU_ROUND_BIAS": "0",
+                "SEPLAB_FFN_ADDMM": "0",
+                "SEPLAB_ATTN_ADDMM": "1",
+                "SEPLAB_AXIAL_PACK": "1",
+                "SEPLAB_AXIAL_NORM": "1",
+                "SEPLAB_ME_STEM_CHUNK": "1",
+                "SEPLAB_MEL_CSR": "1",
+                "SEPLAB_TUNABLE": "1"
+              }
+            },
+            "inference_config": {
+              "model_dim": 256,
+              "model_depth": 12,
+              "use_pope": true,
+              "batch_size": 1,
+              "chunk_size": 588800,
+              "num_overlap": 2,
+              "sample_rate": 44100,
+              "model_sample_rate": 44100,
+              "channels": 2,
+              "samples": 13868154,
+              "use_amp": true,
+              "warmup_calls": 0,
+              "caller_inference_mode": false,
+              "effective_inference_mode": true,
+              "torch_num_threads": 16,
+              "torch_num_interop_threads": 16
+            },
+            "total_stage_wall_sec": 28.053,
+            "sysfs_gate": {
+              "card": "card1",
+              "used_mib": 213.13,
+              "used_pct": 1.3,
+              "runtime_status": "active",
+              "gpu_busy_source": "gpu_busy_percent",
+              "gpu_busy_pct": 0
+            }
+          },
+          "raw_nonfinite_available": true,
+          "raw_nonfinite": 0,
+          "raw_forward_calls": 50,
+          "peak_vram_mib": 1530.2,
+          "vocal_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/warm_v2/_work/vocal_hip.wav",
+          "inst_path": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890/hip/warm_v2/_work/inst_hip.wav",
+          "vocal_sha256": "5270abee622e0b4b53f3e7a1bf40215b0eefa3814d4e42faec6f8503a2307745",
+          "inst_sha256": "d5f21b597b081b968a5680d7e88eb2207a2031ea0b1f65c3a87db71ea504af2f",
+          "output_nonfinite": 0,
+          "harmony_inst_only_present": true
+        }
+      },
+      "v1_abba_sec": [
+        42.31268369000463,
+        41.396197262991336
+      ],
+      "v2_abba_sec": [
+        29.66433068999322,
+        29.615081270996598
+      ],
+      "v1_mean_sec": 41.854440476497984,
+      "v2_mean_sec": 29.63970598049491,
+      "speedup_v2_over_v1": 1.4121071411450998,
+      "strict_core_parity_by_field": {
+        "duration_sec": true,
+        "sample_rate": true,
+        "loudness": true,
+        "stereo_overall": true,
+        "tempo": true,
+        "harmony": true,
+        "low_end_forensics": true,
+        "spectral_6band_pct": true,
+        "structural_boundary_candidates_sec": true
+      },
+      "dsp_core_metrics_parity_hip": true,
+      "performance_goals": {
+        "v2_faster_than_v1": true,
+        "v2_at_least_2pct_faster": true,
+        "v2_latency_target_sec": 31.0,
+        "v2_latency_target_met": true
+      },
+      "v1_vs_v2_vocal_pairs": [
+        {
+          "snr_db": 73.27547122094421,
+          "max_abs_diff": 0.0005236566066741943,
+          "bitwise_identical": false
+        },
+        {
+          "snr_db": 73.27547122094421,
+          "max_abs_diff": 0.0005236566066741943,
+          "bitwise_identical": false
+        }
+      ],
+      "v1_vs_v2_logmel_cosine": [
+        0.9999999888975089,
+        0.9999999888975089
+      ],
+      "repeat_v1": {
+        "snr_db": 361.0321970466776,
+        "max_abs_diff": 0.0,
+        "bitwise_identical": true,
+        "sha256_identical": true
+      },
+      "repeat_v2": {
+        "snr_db": 361.0321920942284,
+        "max_abs_diff": 0.0,
+        "bitwise_identical": true,
+        "sha256_identical": true
+      },
+      "v1_peak_vram_mib": 1513.4,
+      "v2_peak_vram_mib": 1530.2,
+      "v1_raw_finite_note": "v1 does not expose a pre-demix hook; missing values remain null, not assumed zero",
+      "quality_gates": {
+        "dsp_core_metrics_parity": true,
+        "strict_all_core_fields_equal": true,
+        "all_expected_artifacts_present": true,
+        "hip_backend_used_all_legs": true,
+        "v2_raw_nonfinite_zero": true,
+        "saved_waveforms_finite": true,
+        "instrumental_harmony_present": true,
+        "v1_repeat_deterministic": true,
+        "v2_repeat_deterministic": true,
+        "fullsong_snr_ge_65db": true,
+        "fullsong_logmel_cos_ge_0_9998": true
+      },
+      "quality_pass": true
+    }
+  },
+  "last_requested_sections": [
+    "midside",
+    "hip"
+  ],
+  "run_artifact_dir": "<worktree>/seplab-rdna2-direct-hip/results/v2_mcv_abba_artifacts/run_1795906799646164890",
+  "leg_order": [
+    "A1:v1",
+    "B1:v2",
+    "B2:v2",
+    "A2:v1"
+  ],
+  "timing_policy": "fresh processes; architecture warmup then median of 3 synchronized forwards; pipeline warmed OS/JIT caches",
+  "completed_sections": [
+    "chunks",
+    "midside",
+    "hip"
+  ],
+  "all_sections_complete": true,
+  "all_completed_quality_gates_pass": true,
+  "pipeline_runtime_awake_guard": {
+    "no_model_resident": true,
+    "outside_timed_windows": true,
+    "parent_allocated_bytes": 512,
+    "parent_reserved_bytes": 2097152,
+    "before": {
+      "card": "card1",
+      "used_mib": 16.39,
+      "used_pct": 0.1,
+      "runtime_status": "suspended",
+      "runtime_status_after": "suspended",
+      "runtime_usage": 0,
+      "gpu_busy_read_error": "OSError(16, 'Device or resource busy')",
+      "gpu_busy_source": "confirmed_runtime_suspended",
+      "gpu_busy_pct": 0
+    },
+    "after": {
+      "card": "card1",
+      "used_mib": 213.13,
+      "used_pct": 1.3,
+      "runtime_status": "active",
+      "gpu_busy_source": "gpu_busy_percent",
+      "gpu_busy_pct": 6
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "features": {
+    "tuning_equal": true,
+    "novelty_mel_bitwise_equal": true,
+    "chart_mel_bitwise_equal": true
+  },
+  "strict_core_dsp_parity": {
+    "duration_sec": true,
+    "sample_rate": true,
+    "loudness": true,
+    "stereo_overall": true,
+    "tempo": true,
+    "harmony": true,
+    "low_end_forensics": true,
+    "spectral_6band_pct": true,
+    "structural_boundary_candidates_sec": true
+  },
+  "v1_abba_sec": [
+    12.274476523991325,
+    11.575201671992545
+  ],
+  "v2_abba_sec": [
+    13.077579315999174,
+    12.484019573006663
+  ],
+  "v1_mean_sec": 11.924839097991935,
+  "v2_mean_sec": 12.780799444502918,
+  "speedup": 0.9330276364770643,
+  "track_seconds": 314.471,
+  "notes": "CPU-only preliminary ABBA; formal unified benchmark remains bench_mcv_e2e.py."
+}
